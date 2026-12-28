@@ -299,7 +299,7 @@ Calca de moletom
 Capacete
 
 [CRED151]
-Page 2
+Pagina 2
 
 [LOWR]
 Lowrider
@@ -308,112 +308,112 @@ Lowrider
 Super GT
 
 [CRED708]
-Cloning Peds (by Sder)
+Clonagem de pedestres (por Sder)
 
 [GF_H004]
-Katie is your girlfriend now. Katie will get you out of hospital for free. You can pick her up for dates from her place in Paradiso.
+Katie agora e sua namorada. Ela vai tirar voce do hospital de graca. Voce pode busca-la para os encontros na casa dela em Paradiso.
 
 [#044DF7D1]
-Saving...
+Salvando...
 
 [FEA_R6]
 Radio X
 
 [SSTUND4]
-~h~Lung Capacity~w~ - Upgraded. Maximum reached.
+~h~Capacidade pulmonar~w~ - Aprimorada. Nivel maximo atingido.
 
 [FEC_UJS]
-Unique Joystick button only please.
+Use apenas um botao exclusivo do controle.
 
 [CUT123]
-Unlock Vehicle
+Destravar veiculo
 
 [PIZHIG]
-Full Rack
+Prateleira cheia
 
 [PROS_03]
-Nice car
+Belo carro
 
 [MSAL01F]
-And you, er, you took care of those three loose ends?
+E voce, ahn, deu um jeito naqueles tres problemas?
 
 [CAT_EM]
-Whatever else went down,I know I gotts do
+Seja la o que tenha acontecido, sei o que tenho que fazer
 
 [RATNG34]
-Lil' G
+Pequeno G
 
 [URACE]
-X-Flow Exhaust
+Escapamento X-Flow
 
 [CESX_BB]
-Hang ten, CJ!
+Mande ver, CJ!
 
 [MSWE14D]
-What? Who?
+O que? Quem?
 
 [MJET_1B]
-Yo, man, it's Jethro, dude!
+Ei, cara, aqui e o Jethro!
 
 [#04A0E36C]
 F2
 
 [GW_FLEE]
-~w~You fled the fight. Poor show!
+~w~Voce fugiu da luta. Que feio!
 
 [SWSSST]
-~h~Sawn-Off Shotgun Skill~w~ - Gangster level reached. Your lock-on range, accuracy and rate of fire have increased.
+~h~Habilidade com escopeta de cano serrado~w~ - Nivel Gangster alcancado. Seu alcance de mira, precisao e cadencia de tiro aumentaram.
 
 [FES_DAT]
-DATE
+ENCONTRO
 
 [IMP_1]
-~s~ALARM BELLS
+~s~SIRENES DE ALARME
 
 [ZERO_1]
-Air Raid
+Ataque aereo
 
 [SWSRST]
-~h~Rifle Skill~w~ - Gangster level reached. You can fire while moving and your strafe speed has increased.
+~h~Habilidade com rifles~w~ - Nivel Gangster alcancado. Agora voce pode atirar enquanto se move e sua velocidade de deslocamento lateral aumentou.
 
 [#050D5B66]
-RCTRL
+CTRL DIREITO
 
 [MWUZ04B]
-Hey, CJ, what's up with you?
+Ei, CJ, o que ha com voce?
 
 [MTOR05G]
-you don't know the meaning of fear, okay?
+voce nao sabe o que e medo, entendeu?
 
 [BURG_20]
-Use ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ and ~m~~widget_roulette_right~ to select a option.~N~~m~~widget_store_buy~ Select~N~~m~~widget_minigame_cancel~ Back
+Use ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ e ~m~~widget_roulette_right~ para selecionar uma opcao.~N~~m~~widget_store_buy~ Selecionar~N~~m~~widget_minigame_cancel~ Voltar
 
 [WATCHES]
-Watches
+Relogios
 
 [FEC_CAM]
-Camera modes
+Modos de camera
 
 [CRD455A]
-Facial Tracking & Animation
+Rastreamento e animacao facial
 
 [MMILL2K]
-Sure thing, Millie, sure thing. I'll see you right.
+Pode deixar, Millie, pode deixar. Vejo voce depois.
 
 [MSWE04D]
-Grove Street's full of strawberries!
+A Grove Street esta cheia de maricas!
 
 [FEC_RED]
-Redefine Controls
+Redefinir controles
 
 [#05740509]
 K
 
 [STAT249]
-2 Player Chopper Rampage best time
+Melhor tempo no caos de helicoptero para 2 jogadores
 
 [ST_RAN0]
-Learner
+Aprendiz
 
 [STWE010]
 M4
@@ -422,172 +422,172 @@ M4
 VWMYBJD
 
 [TRACKT3]
-Blu Track Pants
+Calca esportiva azul
 
 [STAT014]
-Fashion Budget
+Orcamento para roupas
 
 [#05CFA774]
-Fast Time
+Tempo acelerado
 
 [OY_ONE]
-Oysters ~1~ out of ~1~
+Ostras ~1~ de ~1~
 
 [CRED051]
-Fanny Batter's Brothel
+Bordel da Fanny Batter
 
 [CRED608]
-ARMY
+EXERCITO
 
 [RACE15]
-SF to LV
+San Fierro a Las Venturas
 
 [STAT049]
-BMX best time
+Melhor tempo de BMX
 
 [TSDINER]
-Truck Stop
+Parada de caminhoes
 
 [MMICH1J]
-Michelle, baby... Michelle?
+Michelle, querida... Michelle?
 
 [FORKLFT]
-Forklift
+Empilhadeira
 
 [MROS01K]
-Do whatever it takes to convince Salvatore you're useful to him.
+Faca o que for preciso para convencer Salvatore de que voce e util para ele.
 
 [TRAILER]
-King in Exile
+Rei no exilio
 
 [BLDFF1]
-Chromer Bumper
+Para-choque Chromer
 
 [DEBW7]
-CLOUDY SF
+NUBLADO EM SF
 
 [BJ_01]
-Total Wager
+Aposta total
 
 [STAT214]
-Number of vehicles imported
+Numero de veiculos importados
 
 [HAWAI2]
-Blue Hawaiian
+Havaiano azul
 
 [CRED251]
 Dwayne
 
 [MDEN_1F]
-I'd heard the rumors about you Grove Street cluckers, about Big Smoke an' all,
+Ouvi os rumores sobre voces, seus otarios da Grove Street, sobre o Big Smoke e tudo mais,
 
 [SLOT_08]
-Tap ~m~~widget_mission_start~ to play Roulette. Max Wager $10,000
+Toque em ~m~~widget_mission_start~ para jogar roleta. Aposta maxima: $10.000
 
 [GYM1_62]
-Level 2
+Nivel 2
 
 [W_NMB_3]
-No more bets.
+Nao aceitamos mais apostas.
 
 [FET_STS]
-STATS SAVED TO 'STATS.HTML'
+ESTATISTICAS SALVAS EM 'STATS.HTML'
 
 [CRED408]
 DNB3
 
 [SWSPST]
-~h~Silenced Pistol Skill~w~ - Gangster level reached. You can now move while in the aiming stance. Lock-on range, accuracy, rate of fire and strafe speed have all increased.
+~h~Habilidade com pistola silenciada~w~ - Nivel Gangster alcancado. Agora voce pode se mover enquanto mira. O alcance de mira, a precisao, a cadencia de tiro e a velocidade de deslocamento lateral aumentaram.
 
 [GYM1_85]
-Tap ~m~~widget_minigame_start~ to begin exercising.
+Toque em ~m~~widget_minigame_start~ para comecar a se exercitar.
 
 [ANR_56]
-A new weapon challenge is available.
+Um novo desafio de armas esta disponivel.
 
 [BUSY]
-You look a bit busy, why don't you come back later.
+Voce parece estar ocupado. Que tal voltar mais tarde?
 
 [W_NUM_4]
-Black - 4
+Preto - 4
 
 [DRIVES2]
-Driving School
+Autoescola
 
 [TORRB2]
-Slamin Bumper
+Para-choque Slamin
 
 [FEC_MSH]
-MOUSE SENSITIVITY
+SENSIBILIDADE DO MOUSE
 
 [ST_PR04]
-Corporal
+Cabo
 
 [CUT70]
 SCRASH2
 
 [#0738B07B]
-Walk or Run to the right.
+Andar ou correr para a direita.
 
 [FEC_LOF]
-Look forward
+Olhar para frente
 
 [#07514845]
-Use a button layout similar to Vice City and GTA III.
+Use um esquema de botoes semelhante ao de Vice City e GTA III.
 
 [#076AB8A8]
-Mouse Wheel Backward
+Roda do mouse para tras
 
 [MKT]
-Market
+Mercado
 
 [KART]
 Kart
 
 [#07886A15]
-Press ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ ~m~~widget_roulette_right~ to select spot. Press and hold ~m~~widget_place_bet~ to increase wager. Press and hold ~m~~widget_remove_bet~ to decrease wager. Press ~m~~widget_minigame_cancel~ to quit.
+Pressione ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ ~m~~widget_roulette_right~ para selecionar uma casa. Mantenha ~m~~widget_place_bet~ pressionado para aumentar a aposta. Mantenha ~m~~widget_remove_bet~ pressionado para diminuir a aposta. Pressione ~m~~widget_minigame_cancel~ para sair.
 
 [CRED351]
 WMOPREA
 
 [WEATH7]
-WEATHER CLOUDY COUNTRYSIDE
+TEMPO NUBLADO NO INTERIOR
 
 [GA_15]
-Hope you like the new color
+Espero que goste da nova cor
 
 [TEXXYZ2]
-Writing CAMERA coordinates to file D:\SA_PS2\TEMP_DEBUG.TXT
+Gravando as coordenadas da CAMERA no arquivo D:\SA_PS2\TEMP_DEBUG.TXT
 
 [RIOT_2]
 Los Desperados
 
 [CAT_NG]
-Well, that's one way of looking at shit, I suppose.
+Bem, suponho que essa seja uma maneira de ver as coisas.
 
 [NECKCU2]
-Gold Cuban
+Corrente cubana dourada
 
 [GAMBSTA]
-~s~Your ~h~Gambling Skill~s~ is not high enough to play on this table.
+~s~Sua ~h~habilidade em jogos de azar~s~ nao e alta o bastante para jogar nesta mesa.
 
 [CRED508]
 SWFORI
 
 [VO_004]
-Grove Street - Home. At least it was before I fucked everything up.
+Grove Street - Lar. Pelo menos era, antes de eu estragar tudo.
 
 [SWPIST]
-~h~Pistol Skill~w~ - Gangster level reached. Lock-on range, accuracy and rate of fire have all increased.
+~h~Habilidade com pistolas~w~ - Nivel Gangster alcancado. O alcance de mira, a precisao e a cadencia de tiro aumentaram.
 
 [MCES05E]
-What's wrong, where's Kendl, is she OK?
+O que aconteceu? Onde esta Kendl? Ela esta bem?
 
 [CARM8]
-Rear Bumper
+Para-choque traseiro
 
 [STAT149]
-Cash made in a Taxi
+Dinheiro ganho como taxista
 
 [CUT97]
 SYND_4B
@@ -596,7 +596,7 @@ SYND_4B
 Kristin Samuel
 
 [MWUZ01G]
-They've already started loading boxes.
+Eles ja comecaram a carregar as caixas.
 
 [FEC_EEX]
 Enter+exit
