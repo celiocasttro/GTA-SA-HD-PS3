@@ -1,0 +1,599 @@
+[#000EC9CA]
+Aperte ESC para cancelar.
+
+[FEP_STA]
+Estatisticas
+
+[CUT74]
+STEAL_4
+
+[FEC_MSL]
+LMB
+
+[J_NMB_3]
+Nao ha mais apostas.
+
+[CORNRO2]
+Trancas loiras
+
+[KINC1]
+Ponte Kincaid
+
+[11GROV3]
+Grove
+
+[LG_28]
+Propriedade a venda
+
+[MCES05A]
+Eh.
+
+[STAR]
+Cassino Starfish
+
+[CUT93]
+SYND_4C
+
+[CRED108]
+Sprint infinito
+
+[CAT_NC]
+Nada. So odeio homens.
+
+[WEATH3]
+Parar o tempo
+
+[#00E02013]
+Olhar para tras
+
+[J_NUM_4]
+4
+
+[CRED355]
+SWMYHP1
+
+[FURNCHP]
+Moveis baratos
+
+[BSHEAT1]
+Tenis brancos de cano alto
+
+[GYM1_66]
+Nivel 6
+
+[FDBURG]
+Burger Shot
+
+[SMOX_AB]
+No carro!
+
+[STAT210]
+Nivel de cafetao
+
+[FED_RIP]
+Recarregar IPL
+
+[MDEN_1B]
+Vadia idiota!
+
+[LOSER]
+~r~PERDEDOR!~n~~w~-$~1~
+
+[CRED255]
+T-Bone Mendez
+
+[DEBW3]
+NEVOA ENSOLARADA EM LS
+
+[BJ_05]
+Sua pontuacao
+
+[CRED008]
+Casas das namoradas
+
+[NEWWEAP]
+Uma nova arma esta disponivel para compra.
+
+[MCAT04D]
+Eu nao te amo mais!
+
+[W_NUM_0]
+Zero!
+
+[BCR3_04]
+~s~O ~r~entregador~s~ esta perdendo mercadoria. Mate-o antes que tudo se perca.
+
+[DUMMY1]
+ESTE ROTULO PRECISA ESTAR AQUI !!!
+
+[SASO]
+Som de San Andreas
+
+[TSHIRTA]
+Camiseta Sharps
+
+[MWUZ01K]
+Avise se ouvir alguma coisa.
+
+[UNITY]
+Estacao Unity
+
+[STHC_03]
+Numero de negocios de drogas realizados
+
+[GYM1_81]
+Toque em ~m~~widget_minigame_start~ para usar esta maquina.
+
+[GF_0027]
+Ela quer dar uma volta. Talvez queira parar em algum lugar...
+
+[ANR_52]
+AK47 ~n~Rodada 3
+
+[#0219C110]
+O
+
+[FEC_SM3]
+Missao secundaria ~C~
+
+[TASH]
+Cesar & 'stash
+
+[BJ_WL]
+Jogador vence, jogador perde
+
+[FEC_GAM]
+Modo de gangue ativo
+
+[SHRK14A]
+Acho que voce nao entendeu, Sr. Johnson: EU QUERO MEU DINHEIRO!
+
+[#02434D16]
+Aperte ~m~~widget_swipe_radio_up~ e ~m~~widget_swipe_radio_down~ para trocar de estacao de radio.
+
+[#0246C750]
+Controles do teclado
+
+[CATCUT4]
+Made In Heaven
+
+[CAT_1]
+Loja de bebidas local
+
+[10LS3]
+Los Santos
+
+[MTOR05C]
+E, bem, cara, eu ia falar com voce sobre isso porque, sabe, eu...
+
+[MWUZ04F]
+Te encontro de volta nos Dragons.
+
+[#027F1515]
+Sensibilidade Y
+
+[MTIME4]
+~s~Volte entre 7:00 e 18:00.
+
+[RACE11]
+Go-Go Karting
+
+[PLA_19]
+SELECIONAR
+
+[#02A2636D]
+Tempo com neblina
+
+[STAT010]
+Maior distancia empinando
+
+[HELP5_A]
+Aperte ~m~~widget_brake~ para frear. Mantenha pressionado para dar re se a moto estiver parada.
+
+[FEC_CON]
+Conversa - Nao
+
+[CRED055]
+~r~EXCLUIDA Casa grande
+
+[TPLAY8]
+Passeio por San Fierro
+
+[TRACE_1]
+Torneio de corrida
+
+[CRED451]
+WMYBELL
+
+[ST_RAN4]
+Competente
+
+[TATTOO]
+Estudio de tatuagem
+
+[FEH_GAL]
+Galeria
+
+[CRED208]
+Pagina 20
+
+[PROS_07]
+Vai custar $~1~, esta interessado?
+
+[HUSTLER]
+Hustler
+
+[CUT127]
+Carros, vans e caminhoes S
+
+[FEC_RSP]
+Estacao de radio anterior
+
+[GF_H000]
+Denise agora e sua namorada. Mantenha-a feliz e ela vai te amar. Para leva-la a um encontro, passe na casa dela.
+
+[CRED308]
+BMYST
+
+[SSTUND0]
+~h~Capacidade pulmonar~w~ - Melhorada. Voce consegue prender a respiracao por mais tempo.
+
+[FEA_R2]
+K-DST
+
+[FEC_VST]
+Ver estatisticas
+
+[FES_CRI]
+CRIMES
+
+[WINCH_V]
+Mantenha pressionados ~m~~widget_helicopter_magnet_up~ e ~m~~widget_helicopter_magnet_down~ para aproximar o guincho de um veiculo. Toque em ~m~~widget_drop_crane~ para soltar.
+
+[CRED155]
+Pagina 6
+
+[CAP52]
+Bone preto (para tras)
+
+[BJ_BUST]
+Flagrante!
+
+[MOBRING]
+(Telefone tocando)
+
+[CUT29]
+Se voce nao gosta, entao nao sabe aproveitar o que lhe oferecem ou esta com a companhia errada.
+
+[B_WINS2]
+Armas sexuais
+
+[#03CD2775]
+F6
+
+[MSAL01B]
+Ei, Carl, meu garoto!
+
+[RATNG30]
+Cachorro de rua
+
+[CAT_EI]
+Valeu e tudo mais, vadia, mas voce e louca.
+
+[WINNER]
+VENCEDOR!~n~~w~$~1~
+
+[MJET_1F]
+mas, Cesar, ele contou quantos carros voce consegue arrumar, cara,
+
+[SLAFB2]
+Para-choque dianteiro Slamin
+
+[MCES04Q]
+Encontre-os na lanchonete de Dillimore, no condado de Red.
+
+[TRABOTA]
+Calca de moletom
+
+[CAP56]
+Helmut
+
+[CRED151]
+Pagina 2
+
+[LOWR]
+Lowrider
+
+[SUPERGT]
+Super GT
+
+[CRED708]
+Clonagem de pedestres (por Sder)
+
+[GF_H004]
+Katie agora e sua namorada. Ela vai te tirar do hospital de graca. Voce pode busca-la para encontros na casa dela em Paradiso.
+
+[#044DF7D1]
+Salvando...
+
+[FEA_R6]
+Radio X
+
+[SSTUND4]
+~h~Capacidade pulmonar~w~ - Melhorada. Nivel maximo atingido.
+
+[FEC_UJS]
+Apenas um botao exclusivo do joystick, por favor.
+
+[CUT123]
+Desbloquear veiculo
+
+[PIZHIG]
+Full Rack
+
+[PROS_03]
+Belo carro
+
+[MSAL01F]
+E voce, er, cuidou daqueles tres problemas?
+
+[CAT_EM]
+Seja la o que aconteceu, sei o que tenho que fazer.
+
+[RATNG34]
+Lil' G
+
+[URACE]
+Escapamento X-Flow
+
+[CESX_BB]
+Manda ver, CJ!
+
+[MSWE14D]
+O que? Quem?
+
+[MJET_1B]
+E ai, cara, aqui e o Jethro!
+
+[#04A0E36C]
+F2
+
+[GW_FLEE]
+~w~Voce fugiu da luta. Que vergonha!
+
+[SWSSST]
+~h~Habilidade com escopeta de cano serrado~w~ - Nivel gangster alcancado. Seu alcance de mira, precisao e cadencia de tiro aumentaram.
+
+[FES_DAT]
+DATA
+
+[IMP_1]
+~s~SIRENES DE ALARME
+
+[ZERO_1]
+Ataque aereo
+
+[SWSRST]
+~h~Habilidade com rifle~w~ - Nivel gangster alcancado. Voce pode atirar enquanto se move e sua velocidade de deslocamento aumentou.
+
+[#050D5B66]
+RCTRL
+
+[MWUZ04B]
+E ai, CJ, qual e a sua?
+
+[MTOR05G]
+voce nao sabe o significado do medo, entendeu?
+
+[BURG_20]
+Use ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ e ~m~~widget_roulette_right~ para escolher uma opcao.~N~~m~~widget_store_buy~ Selecionar~N~~m~~widget_minigame_cancel~ Voltar
+
+[WATCHES]
+Relogios
+
+[FEC_CAM]
+Modos de camera
+
+[CRD455A]
+Rastreamento e animacao facial
+
+[MMILL2K]
+Pode deixar, Millie. Te vejo por ai.
+
+[MSWE04D]
+A Grove Street esta cheia de maricas!
+
+[FEC_RED]
+Redefinir controles
+
+[#05740509]
+K
+
+[STAT249]
+Melhor tempo no massacre de helicoptero para 2 jogadores
+
+[ST_RAN0]
+Aprendiz
+
+[STWE010]
+M4
+
+[CRED455]
+VWMYBJD
+
+[TRACKT3]
+Calca esportiva azul
+
+[STAT014]
+Orcamento para roupas
+
+[#05CFA774]
+Tempo rapido
+
+[OY_ONE]
+Ostras ~1~ de ~1~
+
+[CRED051]
+Bordel da Fanny Batter
+
+[CRED608]
+ARMY
+
+[RACE15]
+San Fierro a Las Venturas
+
+[STAT049]
+Melhor tempo no BMX
+
+[TSDINER]
+Lanchonete de estrada
+
+[MMICH1J]
+Michelle, querida... Michelle?
+
+[FORKLFT]
+Empilhadeira
+
+[MROS01K]
+Faca o que for preciso para convencer Salvatore de que voce e util para ele.
+
+[TRAILER]
+King in Exile
+
+[BLDFF1]
+Para-choque Chromer
+
+[DEBW7]
+NUBLADO EM SF
+
+[BJ_01]
+Aposta total
+
+[STAT214]
+Numero de veiculos importados
+
+[HAWAI2]
+Havaiano azul
+
+[CRED251]
+Dwayne
+
+[MDEN_1F]
+Ouvi os boatos sobre voces, seus idiotas da Grove Street, sobre o Big Smoke e tudo mais,
+
+[SLOT_08]
+Toque em ~m~~widget_mission_start~ para jogar Roleta. Aposta maxima: $10.000
+
+[GYM1_62]
+Nivel 2
+
+[W_NMB_3]
+Nao ha mais apostas.
+
+[FET_STS]
+ESTATISTICAS SALVAS EM 'STATS.HTML'
+
+[CRED408]
+DNB3
+
+[SWSPST]
+~h~Habilidade com pistola silenciada~w~ - Nivel gangster alcancado. Agora voce pode se mover enquanto mira. O alcance de mira, a precisao, a cadencia de tiro e a velocidade de deslocamento aumentaram.
+
+[GYM1_85]
+Toque em ~m~~widget_minigame_start~ para comecar a se exercitar.
+
+[ANR_56]
+Um novo desafio de armas esta disponivel.
+
+[BUSY]
+Voce parece ocupado. Volte mais tarde.
+
+[W_NUM_4]
+Preto - 4
+
+[DRIVES2]
+Autoescola
+
+[TORRB2]
+Para-choque Slamin
+
+[FEC_MSH]
+SENSIBILIDADE DO MOUSE
+
+[ST_PR04]
+Cabo
+
+[CUT70]
+SCRASH2
+
+[#0738B07B]
+Ande ou corra para a direita.
+
+[FEC_LOF]
+Olhar para frente
+
+[#07514845]
+Use um layout de botoes semelhante ao de Vice City e GTA III.
+
+[#076AB8A8]
+Roda do mouse para tras
+
+[MKT]
+Mercado
+
+[KART]
+Kart
+
+[#07886A15]
+Aperte ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ ~m~~widget_roulette_right~ para escolher o local. Mantenha ~m~~widget_place_bet~ pressionado para aumentar a aposta. Mantenha ~m~~widget_remove_bet~ pressionado para diminuir a aposta. Aperte ~m~~widget_minigame_cancel~ para sair.
+
+[CRED351]
+WMOPREA
+
+[WEATH7]
+TEMPO NUBLADO NO INTERIOR
+
+[GA_15]
+Espero que goste da nova cor
+
+[TEXXYZ2]
+Gravando coordenadas da CAMERA no arquivo D:\SA_PS2\TEMP_DEBUG.TXT
+
+[RIOT_2]
+Los Desperados
+
+[CAT_NG]
+Bem, suponho que essa seja uma maneira de ver as coisas.
+
+[NECKCU2]
+Corrente cubana dourada
+
+[GAMBSTA]
+~s~Sua ~h~habilidade em jogos de azar~s~ nao e alta o suficiente para jogar nesta mesa.
+
+[CRED508]
+SWFORI
+
+[VO_004]
+Grove Street - Lar. Pelo menos era, antes de eu estragar tudo.
+
+[SWPIST]
+~h~Habilidade com pistola~w~ - Nivel gangster alcancado. O alcance de mira, a precisao e a cadencia de tiro aumentaram.
+
+[MCES05E]
+O que houve? Onde esta a Kendl? Ela esta bem?
+
+[CARM8]
+Para-choque traseiro
+
+[STAT149]
+Dinheiro ganho como taxista
+
+[CUT97]
+SYND_4B
+
+[#07E814B9]
+Kristin Samuel
+
+[MWUZ01G]
+Eles ja comecaram a carregar as caixas.
