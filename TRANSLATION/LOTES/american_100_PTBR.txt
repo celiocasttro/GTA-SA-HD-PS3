@@ -2009,25 +2009,25 @@ Balla
 Las Brujas
 
 [STWE004]
-Shotgun
+Escopeta
 
 [AMMUN]
 Ammu-Nation
 
 [CRED218]
-Page 30
+Pagina 30
 
 [DEBW16]
 RAINY COUNTRYSIDE
 
 [FED_RID]
-Reload IDE
+Recarregar IDE
 
 [TORFB2]
 Para-choque Slamin
 
 [MTOR04G]
-Yes, actually, you are.
+Na verdade, voce e sim.
 
 [MWUZ05B]
 E ai, cara?
@@ -2387,7 +2387,7 @@ Achei que voce gostaria de saber, entende.
 Beleza. Mas tambem podemos apostar dinheiro de verdade.
 
 [MHEL_5A]
-Carl, it's Helena! You think you can show me a good time? You naughty little man!
+Carl, aqui e a Helena! Voce acha que pode me fazer passar bons momentos? Seu danadinho!
 
 [DAY_2]
 SEG
@@ -2396,4 +2396,4 @@ SEG
 OMYRI
 
 [BANDAN7]
-Red Rag Back
+Pano vermelho - costas
