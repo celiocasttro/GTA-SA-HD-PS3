@@ -1,599 +1,599 @@
-[FEC_EEX]
-Enter+exit
+[CUT68]
+GARAG3B
 
-[BCR3_08]
-~s~You can try again every Wednesday and Saturday.
+[JEANSBL]
+Blue Jeans
 
-[GF_2C]
-Yeah, sure, I'd like to go out with you!
+[LRDW5]
+Trance
 
-[FEC_PAU]
-Pause
+[J_REG_2]
+Only regulars at this table, sir.
 
-[SHTBB1]
-Blue Shirt
+[MWUZ00G]
+My people will be expecting a visit.
 
-[BARB_H1]
-To select a haircut, tap it. Tap ~m~~widget_store_accept~ to preview. Tap ~m~~widget_store_cancel~ to exit.
+[MTOR01B]
+This is a friend of yours.
 
-[LGDCE]
-X-Flow Exhaust
+[HYDRAU]
+Hydraulics
 
-[SRES2]
-~h~Respect~w~ - Upgraded. You can now run a four man gang!
+[AMMUN5]
+Ammu-Nation
 
-[MZAHN5A]
-Carl? It's Katie! Let's go out!
+[RYDER_3]
+Catalyst
 
-[CRED259]
-Johnny Sindacco
+[GF_3C]
+Great, I'll give you a call. My name's Barbara by the way.
 
-[SYND_2]
-Jizzy
+[#11534C2A]
+Press and hold ~m~~widget_place_bet~ to increase wager. Press and hold ~m~~widget_remove_bet~ to decrease wager. Tap ~m~~widget_minigame_cancel~ to quit.
 
-[FESZ_LS]
-Load Successful.
+[SHOP2]
+Pro-Laps
 
-[MINIGU]
-Minigun
+[B_WEEL1]
+$1 pays out.
 
-[JOURNEY]
-Journey
+[BURHEAL]
+Salad Meal
 
-[CRED400]
-VLA1
+[#11755946]
+W
 
-[DANCEOD]
-Dancing(dance-CC)
+[CASINO5]
+Intensive Care
 
-[FEM_CLI]
-Create And Load Icons
+[CRED249]
+Jethro
 
-[CRED004]
-Stadiums
+[SLOT_10]
+Tap ~m~~widget_mission_start~ to play Roulette. Max Wager $1,000,000
 
-[MMICH1B]
-You got that right, dick-for-brains!
+[MZAHN4A]
+Hi, it's me, Katie! I got a bit of spare time, and was wondering if you would take me out?...
 
-[STAT041]
-Money made from burglary
+[CLUHIG]
+Cluckin' Huge Meal
 
-[URAARV]
+[CRED410]
+VMAFF2
+
+[FEC_FWE]
+Fire weapon
+
+[ST_MILE]
+miles
+
+[MZER01G]
+Maybe I'll swing by.
+
+[STAT051]
+Longest chase time with 5 or more stars
+
+[HJ_IS]
+INSANE STUNT BONUS: $~1~
+
+[CRED014]
+Collision?
+
+[#11D7125A]
+Use quick finger flicks in the lower left corner of the screen to control a vehicle.
+
+[#11D888BA]
+Push ~m~~widget_ped_move_left~ and ~m~~widget_ped_move_right~, to shift your weight on the bike.
+
+[CRIM]
+People will not converse with a wanted man!
+
+[CS2_11]
+~s~ALARM BELLS RINGING
+
+[#120B195F]
+RESET TO DEFAULT
+
+[WIN_TTL]
+Grand Theft Auto SA
+
+[CRED049]
+Secret ENEXs
+
+[CRED610]
+VWMYAP
+
+[PONY]
+Pony
+
+[ERISTS1]
+Track Top
+
+[STAT251]
+'Keepie Uppy' best time
+
+[MJIZ01G]
+Excuse me, partner, I got a call coming in. Arrivederci.
+
+[CRED214]
+Page 26
+
+[FEA_FM6]
+CLASSIC HIP HOP
+
+[GAL_EGS]
+Empty Gallery Space~n~~n~No photo to display
+
+[STWE008]
+SMG
+
+[GYM1_27]
+30 lbs
+
+[TATREM]
+Remove Tattoo
+
+[GF_0066]
+Oh dear, it doesn't sound like she had a good time...
+
+[#12AAB9A1]
+To select a body part, tap it. Tap ~m~~widget_store_buy~ to remove. Tap ~m~~widget_store_back~ to go back.
+
+[MWUZ05J]
+A'ight.
+
+[J_NUM12]
+12
+
+[MACX_AI]
+He's only gone and died.
+
+[FES_WEA]
+WEAPONS
+
+[CUT35]
+Activate a respawn before playing with 2 players.
+
+[B_NUM32]
+Red - 32
+
+[#133E81F0]
+Weapon Zoom Out.
+
+[CAT_DE]
+Now drive!
+
+[FREIBOX]
+Freight Box
+
+[GUN6]
+Rifles
+
+[B_NEM_1]
+Sir doesn't have sufficient money to back another bet.
+
+[STRARV]
 Alien Roof Vent
 
-[MROS01C]
-I'm kinda busy at the moment, Ken.
+[BOWLSH1]
+Bowling shirt
 
-[#08F1F150]
-Select Steering Method.
+[WEATH11]
+Very sunny
 
-[CRED104]
-Kickboxing
+[BASKBO1]
+Hi-Top Kicks
 
-[SWEX_AH]
-Get us back to the hood, CJ!
+[RYDX_BG]
+Oh, I'm outta here!
 
-[STAT141]
-Maximum INSANE Jump flips
+[W_NUM16]
+Red - 16
 
-[FEC_PWE]
-Previous weapon/target
+[CRED314]
+WMYDRUG
 
-[OP2]
-Object Placer Mode~N~Press ~r~H ~w~for Help
+[#13B5D51C]
+LCTRL
 
-[MCES05M]
-Get out of town.
+[LSINL]
+Los Santos Inlet
 
-[RCTIGER]
-RC Tiger
+[FEC_CF1]
+Setup 1
 
-[LG_24]
-Mod Garage
+[CRED149]
+Andrew Semple
 
-[J_NUM_8]
-8
+[MTRU01F]
+Perfection. They said you were a moron.
 
-[#09470D02]
-\
+[CHEAT3]
+Muscle 50%
 
-[CRED359]
-SWMOTR1
+[SWDEPR]
+~h~Desert Eagle Skill~w~ - Hitman level reached. You can now fire while moving. Lock-on range, accuracy, rate of fire and strafe speed have all increased.
 
-[SULCSI]
-X-Flow Side Skirts
+[#13EFB944]
+Original
 
-[HELWARD]
-Any item of clothing you buy will be delivered to your safe house wardrobe.
+[CRED710]
+Enter as Passenger and Drive-By
 
-[CRED500]
-SHMYCR
+[FED_SCR]
+Show Car Road Grups
 
-[MSWE11A]
-Carl, it's me.
+[FEP_QUI]
+Quit Game
 
-[#099AFE2B]
-Lane Correction
+[CDS]
+CD Shop
 
-[#09A72E43]
-Press ~m~~widget_mission_start~ to play Roulette. Max Wager $1,000,000
+[RATNG28]
+Homeboy
 
-[ERSTSH1]
-Eris T-Shirt
+[GUN2]
+Shotguns
 
-[MTBSKIL]
-~s~You need more cycling skill before you can enter the race. Practice on a bicycle to build up your cycling skill.
+[CAT_DA]
+I have a hideout on Fern Ridge.
 
-[HANKY]
-Hankypanky Point
+[KATANA]
+Katana
 
-[#09CC4668]
-Tap ~m~~widget_camera~ to change cinematic camera type.
+[TRICAS]
+The Four Dragons
 
-[CUT78]
-SYND_3A
+[MKP01C]
+Listen, Rosie's in a tangle
 
-[#0A25B0B1]
-Jump or climb Up.
+[#145345E9]
+Open the Main Menu.
 
-[B_NUM22]
-Black - 22
+[B_NUM36]
+Red - 36
 
-[FES_DEE]
-Deleting Failed! There was an error while deleting the current game. Please check your savegame directory and try again.
+[CUT31]
+Goodbye...
 
-[CUT25]
-Well... I'll tell you.
+[SWE1_BM]
+Get in, nigga!
 
-[MJET_1J]
-No point, man, no point!
+[MBARB8D]
+Hey, it's Barbara! Get over here and lets do something!
 
-[CARSOFF]
-Cars and peds turned off.
+[LOADCOL]
+Loading...
 
-[MSWE14L]
-Hell, no. This is your gig, CJ. You need some stripes.
+[TOM]
+Regular Tom
 
-[CAT_EE]
-Like you said, I got some other shit going on.
+[CHEAT7]
+Fat 100%
 
-[MSAL01N]
-I'll call you.
+[CRED714]
+Shoot Cars (by Alex59)
 
-[RANCHER]
-Rancher
+[MCES01D]
+Yeah, she's around. Pero mira, I was just hitting you up to say that you drive good and you like cars, eh, so eh...
 
-[EASB]
-Easter Basin
+[MTRU01B]
+Carl.
 
-[BARBERS]
-Barber
+[TAMPA]
+Tampa
 
-[CRED304]
-BMYDJ
+[W_NUM12]
+Red - 12
 
-[MHEL_6A]
-Carl! I've been working sooo hard and I just need the attention of a dashing young man!
+[TRAM]
+Tram
 
-[FEC_UNB]
-UNBOUND
+[GF_H018]
+You've abused your girlfriend. Your date is over!
 
-[CRED159]
-Page 10
+[SLAMVAN]
+Slamvan
 
-[ROY]
-Royal Casino
+[WEATH15]
+Rain
 
-[SULASI]
-Alien Side Skirts
+[CONS_4]
+Press and hold ~m~~widget_crane_down~ to lower the wrecker ball.
 
-[CRED700]
-Master Spark (by Ryosuke)
+[CRED310]
+WBDYG1
 
-[WAGER2]
-Minimum
+[MAR]
+Marina
 
-[ELVISHA]
-Elvis Hair
+[GROVE_2]
+Grove 4 Life
 
-[WOFHD01]
-Use the left stick to select the spot. Press and hold ~m~~widget_place_bet~ to increase wager. Press and hold ~m~~widget_remove_bet~ to decrease wager. Press ~m~~widget_minigame_cancel~ to quit.
+[CRED449]
+WMOMIB
 
-[CRED059]
-Vagos Gang House (outside
+[STAT255]
+Progress with Barbara
 
-[PLA_15]
-SAN FIERRO
+[FED_SUB]
+Subtitles
 
-[SWSZST]
-~h~Combat Shotgun Skill~w~ - Gangster level reached. You can now move while in the aiming stance. Lock-on range, rate of fire and strafe speed have all increased.
+[ST_SET]
+~a~ set to ~1~.~1~ New value is ~1~.~1~
 
-[RSW]
-Rockshore West
+[#152961C2]
+Nitro
 
-[CRED600]
-SFFD1
+[FEA_FM2]
+RARE GROOVE
 
-[CRED204]
-Page 16
+[MZAHN1H]
+Katie, sweet baby, you gotta give me one last chance!
 
-[STAT241]
-Horseshoes collected
+[CRED210]
+Page 22
 
-[URACRV]
-X-Flow Roof Vent
+[MJIZ01C]
+Well, my business associates, they need a little assistance.
 
-[#0B5F949A]
-Open Menu
+[FEC_DWA]
+DOWN
 
-[TPLAY4]
-2-Player~n~Heli Hunt-Down!
+[4SPIDER]
+Spider
 
-[#0B6B8BD2]
-Remove Waypoint
+[SANB2]
+San Fierro Bay
 
-[711_D]
-24-7
+[RACE09]
+Dirtbike Danger
 
-[HMLS_01]
-Hey buddy, spare a dollar?
+[CRED614]
+CSOM2
 
-[GYM1_37]
-To lift the weight, tap ~m~~widget_tap_meter_button~ or tap the energy bar when it's inside the highlighted zone. This will increase your muscle. Tap ~m~~widget_minigame_cancel~ to exit.
+[STAT008]
+Distance travelled by helicopter
 
-[GF_0076]
-You are driving too slowly!
-
-[MARQUIS]
-Marquis
-
-[SRESN4]
-~h~Respect~w~ - Lost. You can now only run a five man gang!
-
-[MMILL2C]
-Likewise, baby, likewise.
-
-[WOF_06B]
-Tap ~m~~widget_minigame_start~ to play Wheel of Fortune. Max Wager $1,000
-
-[BOUGHT]
-Purchased
-
-[#0BAF8D3B]
-C
-
-[REMCL]
-Chrome Lights
-
-[GW_ATK]
-~w~Our 'hood is under attack!
-
-[CADRONA]
-Cadrona
-
-[MCAT01E]
-LIAR! You've been hanging out with those stinking putas!
-
-[CRED459]
-SFR3
-
-[GYM1_33]
-90 lbs
-
-[CRED200]
-Page 12
-
-[ISLE]
-The Emerald Isle
-
-[STAT245]
-Calories
-
-[RACE19]
-World War Ace
-
-[FEC_ENV]
-Enter vehicle
-
-[9CROWN]
-Crown
-
-[CRED604]
-CSHER
-
-[CARREC1]
-Car record ON
-
-[STAT018]
-Longest Stoppie time
-
-[PLA_11]
-Tap ~m~~widget_skip_cutscene~ to skip to the end of the flight.
-
-[MCAT01A]
-Hello?
-
-[FEC_LB4]
-Look behind ~C~
-
-[HUNTLEY]
-Huntley
-
-[#0CC24922]
-G
-
-[MADDOGS]
-Madd Dogg's Crib
-
-[#0CDF9F07]
-Joypad Y Sensitivity
-
-[MMILL2G]
-I'm going out of town for a while, so you can make it look like a burglary.
-
-[SRESN0]
-~h~Respect~w~ - Lost. No-one will follow you now!
-
-[MSWE04H]
-You damn straight you will!
-
-[BJ_WD]
-Player Wins, Draw
-
-[GF_0072]
-Oh man. RULE No.2: Try not to make your girl bleed on a date!
-
-[FEC_IRT]
-INS
-
-[MSWE14H]
-It's time for you to announce your return, CJ!
-
-[MJET_1N]
-NOTHING, man! Nothing. It was Dwaine's idea.
-
-[SSTSPT1]
-~h~Stamina~w~ - Upgraded. Maximum reached.
-
-[CAT_EA]
-That was fun, homeboy.
-
-[RATNG38]
-Foot-soldier
-
-[MSAL01J]
-Good boy! Good boy!
-
-[PARA_01]
-~s~Open your parachute!
-
-[CUT21]
-You will be able to choose more options if you are using a vehicle.
-
-[B_NUM26]
-Black - 26
-
-[#0D4874A8]
-Zoom Camera In.
-
-[#0D4A8C0D]
-Grand Theft Auto: San Andreas requires an additional 2.5 GB download. Please make sure you have access to a Wi-Fi Access Point, and that your device is plugged into a power source until the download is complete.
-
-[REC]
-~r~recording~w~
-
-[STRCRF]
-X-Flow Rear Bumper
-
-[MBARB9D]
-CJ, it's Barbara - get over here and take me out, honey!
-
-[GAN]
-Ganton
-
-[CRED704]
-Missile Riding (by ZAZ)
-
-[FLAME]
-Flame
-
-[WOFHD05]
-Total
-
-[CES_CK2]
-~s~This vehicle isn't suitable find another.
-
-[CRED300]
-BMOST
-
-[COM]
-Commerce
-
-[GF_H008]
-Michelle really likes you now... She has left you her car keys!
-
-[FESZ_QM]
-Are you sure you want to load a San Andreas Mission Pack? All current game progress will be lost. Proceed?
-
-[WORKA]
-Woodland Camo
-
-[NOMONEY]
-~s~You need more cash!
-
-[CRED504]
-SOMOBU
-
-[GA_19]
-~r~We're not interested in that model
-
-[#0E338E42]
-To lift the weight, press ~m~~widget_tap_meter_button~ repeatedly. This will increase your muscle. Press ~m~~widget_minigame_cancel~ to exit.
-
-[#0E3E1748]
-Press ~m~~widget_vc_shoot~ to take the picture.
-
-[SLEVB1]
-Brown Shirt
-
-[LG_20]
-Loco
-
-[CRED100]
-Default
-
-[MCES01P]
-These guys can be very nervous to new racers, eh.
-
-[#0E7652BF]
-Touch the lower left corner of the screen to move Carl.
-
-[CARM4]
-Side Skirts
-
-[STAT145]
-Unique Jumps done
-
-[ST_PR08]
-Biggs
-
-[STRARF]
+[URAARF]
 Alien Rear Bumper
 
-[FEH_SNC]
-CLICK LMB / RETURN - SCAN USER TRACKS
+[WATCH4]
+Pro-Laps Black
 
-[FALLO]
-Fallow Bridge
+[J_NUM16]
+16
 
-[MSWE11E]
-Hell no.
+[FEH_BRI]
+Brief
 
-[#0F136056]
-Crane Drop
+[BEITROS]
+Beige Pants
 
-[REMING]
-Remington
+[MTOR04K]
+if you're going to continue working towards your brother's freedom.
 
-[GYM1_89]
-Level
+[FEC_OJS]
+Only One Joystick Buttons per action allowed
 
-[SHRK_3A]
-Mr. Carl Johnson. My records show that you owe me money.
+[#15E903D7]
+Press ~m~~widget_gambling_continue~ to play Project Kaizo.
 
-[STAD_04]
-Blood Ring
+[MSWE05H]
+Go check it out.
 
-[W_NUM_8]
-Black - 8
+[#15F4B3AD]
+Use the left stick to select a level. Press ~m~~widget_store_accept~ to continue. Press ~m~~widget_store_cancel~ to exit.
 
-[MWUZ01C]
-My man found that van you were looking for, by the helipad downtown.
+[GF_0062]
+She's desperate for satisfaction!
 
-[FERN]
-Fern Ridge
+[#15FAAEDB]
+-
 
-[MROS01G]
-Shit! OK, look, I'll drop by later, OK?
+[ANR_17]
+~s~You kicked arse. Move on to stage 2.
 
-[MMICH1F]
-C'mon, Michelle, I'm a fool for you, girl!
+[#16085117]
+Enter/Exit Vehicle
 
-[CRED000]
-PROJECT KAIZO BY KAIZO M
+[B_WEEL5]
+$20 pays out.
 
-[#0FADA459]
-Press ~m~~widget_swap_weapons~ to pick up this weapon. It will replace any weapon you have of the same type.
+[SHOP6]
+Didier Sachs
 
-[#0FAE50AC]
-Targeting Mode
+[FEST_GC]
+Gang Cars Totaled:
 
-[#0FB9CBBB]
-Tap to to select a day. Tap ~m~~widget_store_accept~ to continue. Tap ~m~~widget_store_cancel~ to exit.
+[#16189D5F]
+S
 
-[STAT045]
-Longest exercise bike time
+[SHRK_2A]
+Hello, Carl Johnson.
 
-[CRED404]
-TRIADB
+[FED_MIP]
+MIP MAPPING
 
-[#0FD6D1C1]
-Press ~m~~widget_minigame_start~ to play Blackjack. Max Wager $1,000
+[#16656C26]
+Analog Sensitivity
 
-[BJ_H3]
-Tap ~m~~widget_black_jack_hit~ to hit. Tap ~m~~widget_black_jack_stand~ to stand. Tap ~m~~widget_black_jack_double~ to double down. Tap ~m~~widget_black_jack_split~ to split. Tap ~m~~widget_minigame_cancel~ to quit.
+[CRASH_3]
+Gray Imports
 
-[SYND_6]
-Toreno's Last Flight
+[BOXBLK]
+Black Boxers
 
-[MDEN_1J]
-Only some base-pushing asshole would treat a girl like this!
+[LRDW1]
+Classic
 
-[SLOT_04]
-Tap ~m~~widget_mission_start~ to buy snack: $1.
+[#166DBC18]
+Press ~m~~widget_school_exit~ to access the Options.
 
-[FEC_SVU]
-Save Unsuccessful.
+[NECKSNT]
+Saints Chain
 
-[STAT218]
-Amount of drugs bought
+[AMMUN1]
+Ammu-Nation
 
-[MCES04M]
-Don't worry about me, man.
+[MTOR01F]
+Who the fuck is this?
 
-[BANDA14]
-Green Rag Front
+[SFDWT]
+Downtown
 
-[WZI2_A7]
-Swim back up to the surface to get your breath back. The breath meter will slowly increase back to its maximum.
+[MWUZ00C]
+Hey, if you got some time I'd like for you to come over so we can talk about something.
 
-[STAT151]
-People saved in an Ambulance
+[CALT]
+Calton Heights
 
-[VINCENT]
-Vincent
+[STREAK]
+Brown Streak
 
-[CRED114]
-If there is an active date you must move away from the girlfriend's house, so the change will take effect.
+[SUITTR2]
+Blue Pants
 
-[SPANNER]
-Drive over pickups to repair your car!
+[NOTEAT]
+You are starting to feel hungry and are starting to lose energy. You need to find something to eat.
 
-[LG_34]
-Pay 'n' Spray
+[STAT055]
+Car modification budget
 
-[CRED349]
-BMYPOL1
+[MZER01C]
+Zero? No man, good to hear from you. Wassup?
 
-[BJ_3]
-~s~You don't have enough cash.
+[CRED010]
+Fast-Food restaurants
 
-[MTG02C]
-Yeah, it's nothing, they took the bait like morons!
+[LAHS2B]
+House
 
-[FEC_FOR]
-Forward
+[#16CDE080]
+Press ~m~~widget_minigame_start~ to play Blackjack. Max Wager $10,000
 
-[CRED510]
-SWFYST
+[BJ_HIDE]
+???
 
-[#10855907]
-Odd jobs
+[CRED414]
+DNFOLC1
 
-[MSWE10A]
-Hello?
+[CASINO1]
+Fender Ketchup
 
-[BOBCAT]
-Bobcat
+[STAT208]
+Highest police vehicles destroyed on Rampage
 
-[MOHAWKB]
-Blonde Mohawk
+[CHONG3]
+Red Chonglers
 
-[FEC_EXV]
-Exit vehicle
+[SHORT2]
+Olive Shorts
 
-[CATX_RC]
-Here's your cut, big man.
+[URACRF]
+X-Flow Rear Bumper
 
-[STRCRV]
-X-Flow Roof Vent
+[W_REG_2]
+The house does not recognise you at this table, sir.
+
+[CRED514]
+SHFYPRO
+
+[CESAR_1]
+High Stakes, Low-rider
+
+[SHELSUT]
+Leisure Top
+
+[LG_30]
+Race
+
+[LOC3_JB]
+Yeah, yeah, yeah, yeah, I'd like to thank my fans, my momma and my dealer.
+
+[STAT155]
+Assassinations
+
+[WZI2_A3]
+Your breath will decrease while you're underwater. Once your breath reaches zero, your health will start to decrease.
+
+[BANDA10]
+Black Rag Back
+
+[CAP17]
+Red Beret
+
+[CRED110]
+Random weapons
+
+[ST_PR18]
+Air Chief Marshal
+
+[PS_1]
+'PILOT SCHOOL'
+
+[FES_LOC]
+Load Failed! Save game is not compatible with this version of Grand Theft Auto: San Andreas.~n~~n~Now restarting game.
+
+[HOSP1]
+Hospital 1
+
+[WHET]
+Whetstone
+
+[MERIT]
+Merit
+
+[MSWE10E]
+Since you been away, shit has changed 'round here.
+
+[KICK1_9]
+SCORE
+
+[CRED245]
+Maccer
+
+[TX_FULL]
+~r~You need an empty car to start taxi missions.
+
+[CASINO9]
+Freefall
+
+[STAT200]
+Number of meals eaten
+
+[WUZI_1]
+Mountain Cloud Boys
+
+[#1848D98C]
+Resolution
+
+[CRED018]
+Partly
+
+[MOTEL1]
+Jefferson Motel
+
+[BBJERY1]
+Baseball T
+
+[LOCX_AB]
+Wait, wait for your boy!
+
+[#188FB7A8]
+Press ~m~~widget_camera~ to change view. Press ~m~~widget_minigame_cancel~ to quit the private dance.
+
+[MCAT05D]
+I ain't interested in these stupid games!
+
+[QUINST]
+Quadruple insane stunt
+
+[RACE3]
+~s~2
+
+[STR_02]
+Tap ~m~~widget_camera~ to change view. Tap ~m~~widget_minigame_cancel~ to quit the private dance.
+
+[HASH]
+Hashbury
