@@ -597,3 +597,603 @@ Kristin Samuel
 
 [MWUZ01G]
 Eles ja comecaram a carregar as caixas.
+
+[FEC_EEX]
+Entrar+sair
+
+[BCR3_08]
+~s~Voce pode tentar novamente toda quarta-feira e sabado.
+
+[GF_2C]
+Claro, eu adoraria sair com voce!
+
+[FEC_PAU]
+Pausar
+
+[SHTBB1]
+Camisa azul
+
+[BARB_H1]
+Para escolher um corte de cabelo, toque nele. Toque em ~m~~widget_store_accept~ para visualizar. Toque em ~m~~widget_store_cancel~ para sair.
+
+[LGDCE]
+Escapamento X-Flow
+
+[SRES2]
+~h~Respeito~w~ - Aumentou. Agora voce pode comandar uma gangue de quatro homens!
+
+[MZAHN5A]
+Carl? Aqui e a Katie! Vamos sair!
+
+[CRED259]
+Johnny Sindacco
+
+[SYND_2]
+Jizzy
+
+[FESZ_LS]
+Carregamento concluido.
+
+[MINIGU]
+Minigun
+
+[JOURNEY]
+Journey
+
+[CRED400]
+VLA1
+
+[DANCEOD]
+Danca(dance-CC)
+
+[FEM_CLI]
+Criar e carregar icones
+
+[CRED004]
+Estadios
+
+[MMICH1B]
+Pode apostar, seu completo idiota!
+
+[STAT041]
+Dinheiro ganho em roubos
+
+[URAARV]
+Entrada de ar Alien no teto
+
+[MROS01C]
+Estou meio ocupado agora, Ken.
+
+[#08F1F150]
+Selecione o metodo de direcao.
+
+[CRED104]
+Kickboxing
+
+[SWEX_AH]
+Leve a gente de volta pra quebrada, CJ!
+
+[STAT141]
+Maximo de piruetas em saltos INSANOS
+
+[FEC_PWE]
+Arma/alvo anterior
+
+[OP2]
+Modo de posicionar objetos~N~Pressione ~r~H ~w~para obter ajuda
+
+[MCES05M]
+Saia da cidade.
+
+[RCTIGER]
+RC Tiger
+
+[LG_24]
+Oficina de modificacoes
+
+[J_NUM_8]
+8
+
+[#09470D02]
+\
+
+[CRED359]
+SWMOTR1
+
+[SULCSI]
+X-Flow Side Skirts
+
+[HELWARD]
+Qualquer roupa que voce comprar sera entregue no guarda-roupa da sua casa.
+
+[CRED500]
+SHMYCR
+
+[MSWE11A]
+Carl, sou eu.
+
+[#099AFE2B]
+Correcao de faixa
+
+[#09A72E43]
+Pressione ~m~~widget_mission_start~ para jogar Roleta. Aposta maxima: $1.000.000
+
+[ERSTSH1]
+Camiseta Eris
+
+[MTBSKIL]
+~s~Voce precisa de mais habilidade com bicicletas para participar da corrida. Pratique com uma bicicleta para melhorar sua habilidade.
+
+[HANKY]
+Ponto Hankypanky
+
+[#09CC4668]
+Toque em ~m~~widget_camera~ para mudar o tipo de camera cinematografica.
+
+[CUT78]
+SYND_3A
+
+[#0A25B0B1]
+Pule ou suba.
+
+[B_NUM22]
+Black - 22
+
+[FES_DEE]
+Falha ao excluir! Ocorreu um erro ao excluir o jogo atual. Verifique o diretorio dos jogos salvos e tente novamente.
+
+[CUT25]
+Bem... vou te contar.
+
+[MJET_1J]
+Nao adianta, cara, nao adianta!
+
+[CARSOFF]
+Carros e pedestres desativados.
+
+[MSWE14L]
+De jeito nenhum. Esse e o seu trabalho, CJ. Voce precisa ganhar respeito.
+
+[CAT_EE]
+Como voce disse, tenho outras merdas pra resolver.
+
+[MSAL01N]
+Vou te ligar.
+
+[RANCHER]
+Rancher
+
+[EASB]
+Easter Basin
+
+[BARBERS]
+Barbeiro
+
+[CRED304]
+BMYDJ
+
+[MHEL_6A]
+Carl! Tenho trabalhado taaanto e so preciso da atencao de um jovem encantador!
+
+[FEC_UNB]
+UNBOUND
+
+[CRED159]
+Page 10
+
+[ROY]
+Royal Casino
+
+[SULASI]
+Alien Side Skirts
+
+[CRED700]
+Master Spark (by Ryosuke)
+
+[WAGER2]
+Minimo
+
+[ELVISHA]
+Elvis Hair
+
+[WOFHD01]
+Use o direcional esquerdo para selecionar o local. Mantenha ~m~~widget_place_bet~ pressionado para aumentar a aposta. Mantenha ~m~~widget_remove_bet~ pressionado para diminuir a aposta. Pressione ~m~~widget_minigame_cancel~ para sair.
+
+[CRED059]
+Vagos Gang House (outside
+
+[PLA_15]
+SAN FIERRO
+
+[SWSZST]
+~h~Habilidade com Escopeta de Combate~w~ - Nivel Gangster alcancado. Agora voce pode se mover enquanto mira. O alcance da trava de mira, a cadencia de tiro e a velocidade de movimentacao lateral aumentaram.
+
+[RSW]
+Rockshore West
+
+[CRED600]
+SFFD1
+
+[CRED204]
+Page 16
+
+[STAT241]
+Ferraduras coletadas
+
+[URACRV]
+X-Flow Roof Vent
+
+[#0B5F949A]
+Abrir menu
+
+[TPLAY4]
+2 jogadores~n~Caca ao helicoptero!
+
+[#0B6B8BD2]
+Remover ponto de rota
+
+[711_D]
+24-7
+
+[HMLS_01]
+Ei, amigo, pode me dar um dolar?
+
+[GYM1_37]
+Para levantar o peso, toque em ~m~~widget_tap_meter_button~ ou toque na barra de energia quando ela estiver na area destacada. Isso aumentara seus musculos. Toque em ~m~~widget_minigame_cancel~ para sair.
+
+[GF_0076]
+Voce esta dirigindo devagar demais!
+
+[MARQUIS]
+Marquis
+
+[SRESN4]
+~h~Respeito~w~ - Diminuiu. Agora voce so pode comandar uma gangue de cinco homens!
+
+[MMILL2C]
+Igualmente, querida, igualmente.
+
+[WOF_06B]
+Toque em ~m~~widget_minigame_start~ para jogar Roda da Fortuna. Aposta maxima: $1.000
+
+[BOUGHT]
+Comprado
+
+[#0BAF8D3B]
+C
+
+[REMCL]
+Luzes cromadas
+
+[GW_ATK]
+~w~Nossa quebrada esta sob ataque!
+
+[CADRONA]
+Cadrona
+
+[MCAT01E]
+MENTIROSA! Voce anda saindo com aqueles putos imundos!
+
+[CRED459]
+SFR3
+
+[GYM1_33]
+90 libras
+
+[CRED200]
+Page 12
+
+[ISLE]
+The Emerald Isle
+
+[STAT245]
+Calorias
+
+[RACE19]
+World War Ace
+
+[FEC_ENV]
+Entrar no veiculo
+
+[9CROWN]
+Crown
+
+[CRED604]
+CSHER
+
+[CARREC1]
+Registro de carros ATIVADO
+
+[STAT018]
+Maior tempo de stoppie
+
+[PLA_11]
+Toque em ~m~~widget_skip_cutscene~ para pular para o fim do voo.
+
+[MCAT01A]
+Alô?
+
+[FEC_LB4]
+Olhar para tras ~C~
+
+[HUNTLEY]
+Huntley
+
+[#0CC24922]
+G
+
+[MADDOGS]
+Madd Dogg's Crib
+
+[#0CDF9F07]
+Sensibilidade vertical do controle
+
+[MMILL2G]
+Vou sair da cidade por um tempo, entao voce pode fazer parecer que houve um roubo.
+
+[SRESN0]
+~h~Respeito~w~ - Diminuiu. Ninguem vai seguir voce agora!
+
+[MSWE04H]
+Pode ter certeza que vai!
+
+[BJ_WD]
+Jogador vence, empate
+
+[GF_0072]
+Ah, cara. REGRA No. 2: tente nao fazer sua garota sangrar durante um encontro!
+
+[FEC_IRT]
+INS
+
+[MSWE14H]
+Esta na hora de anunciar seu retorno, CJ!
+
+[MJET_1N]
+NADA, cara! Nada. Foi ideia do Dwaine.
+
+[SSTSPT1]
+~h~Folego~w~ - Melhorado. Nivel maximo alcancado.
+
+[CAT_EA]
+Foi divertido, parceiro.
+
+[RATNG38]
+Soldado de infantaria
+
+[MSAL01J]
+Muito bem! Muito bem!
+
+[PARA_01]
+~s~Abra seu paraquedas!
+
+[CUT21]
+Voce tera mais opcoes se estiver usando um veiculo.
+
+[B_NUM26]
+Black - 26
+
+[#0D4874A8]
+Aproximar a camera.
+
+[#0D4A8C0D]
+Grand Theft Auto: San Andreas requer um download adicional de 2,5 GB. Certifique-se de ter acesso a um ponto de acesso Wi-Fi e mantenha seu dispositivo conectado a uma fonte de energia ate o download terminar.
+
+[REC]
+~r~gravando~w~
+
+[STRCRF]
+Parachoque traseiro X-Flow
+
+[MBARB9D]
+CJ, aqui e a Barbara. Venha me buscar para sairmos, querido!
+
+[GAN]
+Ganton
+
+[CRED704]
+Missile Riding (by ZAZ)
+
+[FLAME]
+Flame
+
+[WOFHD05]
+Total
+
+[CES_CK2]
+~s~Este veiculo nao serve. Encontre outro.
+
+[CRED300]
+BMOST
+
+[COM]
+Commerce
+
+[GF_H008]
+Michelle gosta muito mais de voce agora... Ela deixou as chaves do carro com voce!
+
+[FESZ_QM]
+Tem certeza de que deseja carregar um Pacote de Missoes de San Andreas? Todo o progresso atual sera perdido. Deseja continuar?
+
+[WORKA]
+Camuflagem Woodland
+
+[NOMONEY]
+~s~Voce precisa de mais dinheiro!
+
+[CRED504]
+SOMOBU
+
+[GA_19]
+~r~Nao estamos interessados nesse modelo
+
+[#0E338E42]
+Para levantar o peso, pressione ~m~~widget_tap_meter_button~ repetidamente. Isso aumentara seus musculos. Pressione ~m~~widget_minigame_cancel~ para sair.
+
+[#0E3E1748]
+Pressione ~m~~widget_vc_shoot~ para tirar a foto.
+
+[SLEVB1]
+Camisa marrom
+
+[LG_20]
+Loco
+
+[CRED100]
+Default
+
+[MCES01P]
+Esses caras podem ficar bem nervosos com pilotos novos, hein.
+
+[#0E7652BF]
+Toque no canto inferior esquerdo da tela para mover Carl.
+
+[CARM4]
+Saias laterais
+
+[STAT145]
+Saltos unicos realizados
+
+[ST_PR08]
+Biggs
+
+[STRARF]
+Parachoque traseiro Alien
+
+[FEH_SNC]
+CLIQUE LMB / RETURN - BUSCAR FAIXAS DO USUARIO
+
+[FALLO]
+Fallow Bridge
+
+[MSWE11E]
+De jeito nenhum.
+
+[#0F136056]
+Soltar guindaste
+
+[REMING]
+Remington
+
+[GYM1_89]
+Nivel
+
+[SHRK_3A]
+Sr. Carl Johnson. Meus registros mostram que voce me deve dinheiro.
+
+[STAD_04]
+Blood Ring
+
+[W_NUM_8]
+Black - 8
+
+[MWUZ01C]
+Meu homem encontrou aquela van que voce estava procurando, perto do heliponto no centro.
+
+[FERN]
+Fern Ridge
+
+[MROS01G]
+Merda! Tudo bem, olha, passo ai mais tarde, OK?
+
+[MMICH1F]
+Vamos, Michelle, sou louco por voce, garota!
+
+[CRED000]
+PROJECT KAIZO BY KAIZO M
+
+[#0FADA459]
+Pressione ~m~~widget_swap_weapons~ para pegar esta arma. Ela substituira qualquer arma que voce tenha do mesmo tipo.
+
+[#0FAE50AC]
+Modo de mira
+
+[#0FB9CBBB]
+Toque para selecionar um dia. Toque em ~m~~widget_store_accept~ para continuar. Toque em ~m~~widget_store_cancel~ para sair.
+
+[STAT045]
+Maior tempo na bicicleta ergometrica
+
+[CRED404]
+TRIADB
+
+[#0FD6D1C1]
+Pressione ~m~~widget_minigame_start~ para jogar Blackjack. Aposta maxima: $1.000
+
+[BJ_H3]
+Toque em ~m~~widget_black_jack_hit~ para pedir carta. Toque em ~m~~widget_black_jack_stand~ para parar. Toque em ~m~~widget_black_jack_double~ para dobrar a aposta. Toque em ~m~~widget_black_jack_split~ para dividir. Toque em ~m~~widget_minigame_cancel~ para sair.
+
+[SYND_6]
+Toreno's Last Flight
+
+[MDEN_1J]
+So um babaca que quer se impor trataria uma garota assim!
+
+[SLOT_04]
+Toque em ~m~~widget_mission_start~ para comprar um lanche: $1.
+
+[FEC_SVU]
+Falha ao salvar.
+
+[STAT218]
+Quantidade de drogas compradas
+
+[MCES04M]
+Nao se preocupe comigo, cara.
+
+[BANDA14]
+Pano verde - frente
+
+[WZI2_A7]
+Nade de volta ate a superficie para recuperar o folego. A barra de folego aumentara lentamente ate o maximo.
+
+[STAT151]
+Pessoas salvas em uma ambulancia
+
+[VINCENT]
+Vincent
+
+[CRED114]
+Se houver um encontro em andamento, voce precisa se afastar da casa da namorada para que a alteracao entre em vigor.
+
+[SPANNER]
+Passe por cima dos itens para consertar seu carro!
+
+[LG_34]
+Pay 'n' Spray
+
+[CRED349]
+BMYPOL1
+
+[BJ_3]
+~s~Voce nao tem dinheiro suficiente.
+
+[MTG02C]
+Sim, nao foi nada, eles caíram na isca como idiotas!
+
+[FEC_FOR]
+Avancar
+
+[CRED510]
+SWFYST
+
+[#10855907]
+Trabalhos extras
+
+[MSWE10A]
+Alô?
+
+[BOBCAT]
+Bobcat
+
+[MOHAWKB]
+Moicano loiro
+
+[FEC_EXV]
+Sair do veiculo
+
+[CATX_RC]
+Aqui esta sua parte, chefao.
+
+[STRCRV]
+Entrada de ar X-Flow no teto
