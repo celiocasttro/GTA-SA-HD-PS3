@@ -32,13 +32,13 @@ Mega
 Acidente
 
 [MART]
-Martin Bridge
+Ponte Martin
 
 [MSMK01K]
-Gimme a break, I ain't as fat as you.
+Ah, me poupe, nao sou tao gordo quanto voce.
 
 [CAP33]
-Grn Cap (Side)
+Bone verde (de lado)
 
 [CRED134]
 Neil Walker
@@ -50,13 +50,13 @@ Numero de garotas agenciadas
 BIKDRUG
 
 [CRD308M]
-Grove Street Families Gang - Solo, A da Business, Vincent Lomax, Gregory Johnson, Ricky Harris
+Gangue Grove Street Families - Solo, A da Business, Vincent Lomax, Gregory Johnson, Ricky Harris
 
 [ATUTOR]
 Toque em ~m~~widget_mission_start_vigilante~ para ativar as missoes de paramedico.
 
 [CUT146]
-Trailer B
+Reboque B
 
 [WUZX_AM]
 Aonde voce vai, CJ?
@@ -68,13 +68,13 @@ Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $5.
 WFORI
 
 [GARV1]
-Garver Bridge
+Ponte Garver
 
 [X7_11C]
 24-7
 
 [MSWE12A]
-Carl, what's up? It's your brother.
+Carl, e ai? Aqui e seu irmao.
 
 [BUST_1]
 Quando voce estiver sendo procurado, a policia local tentara prende-lo.
@@ -89,7 +89,7 @@ Toque em uma parte do corpo para seleciona-la. Toque em ~m~~widget_store_accept~
 Padrinho
 
 [CUT48]
-Detenshion
+Detencao
 
 [STAT196]
 Total de vitorias no bilhar
@@ -140,7 +140,7 @@ Mas tivemos um grande desastre. Nao vou poder rimar, meu microfone quebrou!
 Vibrador grande
 
 [RATNG2]
-Square
+Quadrado
 
 [CRED430]
 WFYCRK
@@ -215,7 +215,7 @@ RALT
 Premio de $1
 
 [CRED030]
-Small generic 24/7
+Pequena loja 24/7 generica
 
 [FEC_CMR]
 Mudar camera
@@ -290,7 +290,7 @@ Armas pesadas
 Cesar
 
 [GGC]
-Greenglass College
+Faculdade Greenglass
 
 [UZI]
 Micro SMG
@@ -299,7 +299,7 @@ Micro SMG
 Numero de cofres arrombados
 
 [BURGHEL]
-~s~You can only trigger the burglary missions between 20:00 and 6:00.
+~s~~s~Voce so pode iniciar as missoes de roubo entre 20:00 e 6:00.
 
 [MSWE12E]
 E as pessoas continuam tentando me pegar.
@@ -341,7 +341,7 @@ Iniciar ou cancelar missoes especificas de veiculos ou usar itens de missao, com
 Vermelho - 16
 
 [CUT11]
-Verdant Meadows Airfield
+Aeroporto de Verdant Meadows
 
 [CATX_UJ]
 Eu nao te amo mais!
@@ -431,7 +431,7 @@ Ninguem vai te respeitar se voce nao representar sua quebrada!
 ~s~Booth1
 
 [LGDASI]
-Alien Side Skirts
+Saias laterais Alien
 
 [MMILL1G]
 Todos concordam, entao: Carl Johnson e um merda. Ate mais, Carl!
@@ -449,7 +449,7 @@ Melhor posicao em Manobras no Deserto
 BFYPRO
 
 [CUT117]
-Kaizo M (YouTube)~n~Check Forum Mix mods for more info.~n~~n~Anyone asking or talking about this mod on the main YouTube channel on videos not related to the mod will be blocked.
+Kaizo M (YouTube)~n~Confira o Forum Mix Mods para mais informacoes.~n~~n~Qualquer pessoa que perguntar ou falar sobre este mod no canal principal do YouTube, em videos que nao sejam relacionados ao mod, sera bloqueada.
 
 [#2825622D]
 Resultados
@@ -470,10 +470,10 @@ Praia de Verona
 Encontro na discoteca
 
 [NECKAFR]
-Africa Pendant
+Pingente da Africa
 
 [#2875EE6F]
-Placing your thumb on the lower left corner of the screen will show an analog stick. Sensitivity can be set in the Redefine Controls Menu.
+Ao colocar o dedo no canto inferior esquerdo da tela, um controle analogico aparecera. A sensibilidade pode ser ajustada no menu Redefinir controles.
 
 [CATX_UB]
 Idiota, Carl, idiota!
@@ -494,13 +494,13 @@ Entra, CJ, rapido!
 Nao oficial, quer dizer, 'ilegal', certo?
 
 [FURNDES]
-Tableau
+Quadro
 
 [#28F12821]
 Carro flutuante
 
 [BRDROF2]
-Slamin Roof
+Teto Slamin
 
 [SEXGOD]
 Agenciamento concluido! Agora as prostitutas pagarao a VOCE para se relacionar com elas!
@@ -527,7 +527,7 @@ Voce quer seu irmao fora da cadeia?
 Casa
 
 [BLDVH]
-Vinyl Hardtop
+Teto rigido de vinil
 
 [BIGE]
 'A Grande Orelha'
@@ -548,7 +548,7 @@ Jogar como Jezz
 Orcamento com comida
 
 [CRED065]
-OFTEST (exit)
+OFTEST (sair)
 
 [SET1EN]
 Configuracao 1. Ativada.
