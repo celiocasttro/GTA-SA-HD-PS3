@@ -2397,3 +2397,603 @@ OMYRI
 
 [BANDAN7]
 Pano vermelho - costas
+
+[W_NUM36]
+Vermelho - 36
+
+[LG_49]
+Destino
+
+[GOTKEY]
+~s~Voce conseguiu o cartao de acesso para o roubo ao cassino.
+
+[ST_GNG3]
+Rifa de San Fierro
+
+[NO_PCCD]
+Insira o CD de GTA San Andreas ou pressione ESC para cancelar
+
+[CLUHEAL]
+Refeicao de salada
+
+[MTRU03F]
+Venha me encontrar.
+
+[FEC_DLF]
+Falha ao excluir.
+
+[MBARB1J]
+Remover nivel de procurado
+
+[SRW3]
+Mega
+
+[LG_14]
+Acidente
+
+[MART]
+Martin Bridge
+
+[MSMK01K]
+Gimme a break, I ain't as fat as you.
+
+[CAP33]
+Grn Cap (Side)
+
+[CRED134]
+Neil Walker
+
+[STAT171]
+Numero de garotas agenciadas
+
+[CRED530]
+BIKDRUG
+
+[CRD308M]
+Grove Street Families Gang - Solo, A da Business, Vincent Lomax, Gregory Johnson, Ricky Harris
+
+[ATUTOR]
+Toque em ~m~~widget_mission_start_vigilante~ para ativar as missoes de paramedico.
+
+[CUT146]
+Trailer B
+
+[WUZX_AM]
+Aonde voce vai, CJ?
+
+[#22661875]
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $5.
+
+[CRED369]
+WFORI
+
+[GARV1]
+Garver Bridge
+
+[X7_11C]
+24-7
+
+[MSWE12A]
+Carl, what's up? It's your brother.
+
+[BUST_1]
+Quando voce estiver sendo procurado, a policia local tentara prende-lo.
+
+[RYDERS]
+Casa do Ryder
+
+[#22BEC45B]
+Toque em uma parte do corpo para seleciona-la. Toque em ~m~~widget_store_accept~ para remover. Toque em ~m~~widget_store_cancel~ para voltar.
+
+[RATNG51]
+Padrinho
+
+[CUT48]
+Detenshion
+
+[STAT196]
+Total de vitorias no bilhar
+
+[CLUMED]
+Refeicao grande do Cluckin' Bell
+
+[STRATUM]
+Stratum
+
+[B_REG_2]
+O cassino nao reconhece seu limite nesta mesa, senhor.
+
+[BOWLER2]
+Chapeu-coco vermelho
+
+[DNC_H2]
+Tem certeza? Toque em ~m~~widget_store_accept~ para sair. Toque em ~m~~widget_store_cancel~ para voltar a dancar.
+
+[VGSHM3]
+Casa
+
+[GF_1C]
+Legal! Vou te ligar. A gente devia sair qualquer dia!
+
+[MWUZ02G]
+Achei que voce gostaria de vir junto.
+
+[MTOR03B]
+Que babaca!
+
+[JUNIHI]
+Juniper Hill
+
+[FEC_NUM]
+NUM
+
+[TUXEDO]
+Smoking
+
+[GF_APP5]
+Voce perdeu seu encontro com Millie. Ela nao vai ficar feliz.
+
+[MLOC03F]
+Mas tivemos um grande desastre. Nao vou poder rimar, meu microfone quebrou!
+
+[MSWE02A]
+Vibrador grande
+
+[RATNG2]
+Square
+
+[CRED430]
+WFYCRK
+
+[CRED269]
+Millie
+
+[PLA_3]
+SEGUNDA-FEIRA
+
+[MZAHN6A]
+Oi, querido, aqui e a Katie. Vamos sair pela cidade ou algo assim!
+
+[MROS02C]
+Rosenberg?
+
+[MMICH2B]
+Oi, Michelle! Vou te buscar com meu carro novo.
+
+[CRED034]
+Pequeno, sem estande de tiro
+
+[W_WEEL5]
+Premio de $20
+
+[STRCFF]
+Para-choque dianteiro X-Flow
+
+[MANCBLK]
+Chapeu preto de sol
+
+[STAT071]
+Habilidade com Desert Eagle
+
+[MSWE02E]
+Coquetel molotov
+
+[RATNG6]
+X-9
+
+[MLOC03B]
+E ai, Loc.
+
+[FES_ACH]
+CONQUISTAS
+
+[GF_APP1]
+Voce perdeu seu encontro com Michelle. Ela nao vai ficar feliz.
+
+[FEC_TFL]
+Controle especial esquerdo
+
+[ANR_1]
+Teste suas habilidades no desafio do estande de tiro da Ammu-Nation.
+
+[LGDCSI]
+Saias laterais X-Flow
+
+[MWUZ02C]
+E ai, como estao as coisas depois... voce sabe.
+
+[FEC_JUM]
+Pular
+
+[DEAD]
+Morto
+
+[#2457A1B2]
+RALT
+
+[W_WEEL1]
+Premio de $1
+
+[CRED030]
+Small generic 24/7
+
+[FEC_CMR]
+Mudar camera
+
+[STAT075]
+Habilidade com pistola-metralhadora
+
+[#24B0D398]
+Quando CJ estiver com a bola, pressione ~m~~widget_mission_start~ para iniciar o modo desafio.
+
+[MROS02G]
+Facil falar, esse tal de Salvatore pode me matar a qualquer momento.
+
+[#24B598C0]
+Use ~m~~widget_crane_down~ para abaixar o ima. Use ~m~~widget_crane_up~ para levantar o ima.
+
+[SAVCS]
+Frisos cromados
+
+[PLA_7]
+SEXTA-FEIRA
+
+[STAT228]
+Total de respeito nas missoes
+
+[#24D925A4]
+Salve seu progresso.~n~ Deseja abrir a loja?
+
+[CRED434]
+WFYBU
+
+[#24FB8202]
+Pressione ~m~~widget_minigame_start~ para jogar Blackjack. Aposta maxima: $100
+
+[FEM_TS]
+Teste de salvamento:
+
+[WOF_13]
+Pagamento
+
+[STAT328]
+Habilidade atual com armas
+
+[CRED534]
+HECK1
+
+[CRD308I]
+Katie Zhan - China Chow
+
+[CUT142]
+Teleportar para o local
+
+[CLOTHC]
+Toque em ~m~~widget_store_buy~ para comprar. Toque em ~m~~widget_store_back~ para voltar.
+
+[CRED130]
+A opcao de obter todos os trofeus so funciona uma vez.
+
+[CAP37]
+Bone vermelho (para tras)
+
+[STAT175]
+Maior numero de carros estacionados no manobrista
+
+[GREET]
+Armas pesadas
+
+[MBARB1N]
+4 estrelas
+
+[LG_10]
+Cesar
+
+[GGC]
+Greenglass College
+
+[UZI]
+Micro SMG
+
+[STAT192]
+Numero de cofres arrombados
+
+[BURGHEL]
+~s~You can only trigger the burglary missions between 20:00 and 6:00.
+
+[MSWE12E]
+E as pessoas continuam tentando me pegar.
+
+[#25C3EB0F]
+Nao definido
+
+[RATNG55]
+Marca desconhecida
+
+[#25E63186]
+Mantenha pressionados ~m~~widget_ped_move_up~, ~m~~widget_ped_move_left~, ~m~~widget_ped_move_down~ e ~m~~widget_ped_move_right~ para mover Carl.
+
+[VP13]
+DOIS PARES
+
+[HELP31]
+Para atirar de dentro do carro, primeiro olhe para a esquerda ou direita usando ~m~~widget_look_left~ ou ~m~~widget_look_right~. Depois atire usando ~m~~widget_attack~.
+
+[FE_HLPU]
+~x~ Substituir foto
+
+[FEH_AUD]
+Audio
+
+[MSAL02J]
+entao, se me der licenca.
+
+[MODNULL]
+PADRAO
+
+[LEARJET]
+Learjet
+
+[#2665276B]
+Iniciar ou cancelar missoes especificas de veiculos ou usar itens de missao, como bomba veicular ou ferrao.
+
+[B_NUM16]
+Vermelho - 16
+
+[CUT11]
+Verdant Meadows Airfield
+
+[CATX_UJ]
+Eu nao te amo mais!
+
+[MTRU03B]
+Carl. Sou eu. O Truth. Temos um encontro com o destino, cara.
+
+[W_NEM_1]
+O senhor nao tem fundos suficientes para cobrir a aposta.
+
+[#2693C2C1]
+Dirigir sobre a agua
+
+[STAT128]
+Balas que acertaram
+
+[ST_GNG7]
+Varrio Los Aztecas
+
+[FEA_MPM]
+MODO DE JOGO
+
+[#26B9EE56]
+Pressione ~m~~widget_store_buy~ para comprar. Pressione ~m~~widget_store_cancel~ para sair.
+
+[CRED330]
+OFYRI
+
+[W_NUM32]
+Red - 32
+
+[#26DECAB6]
+Tentar novamente a partir do ultimo ponto de controle?
+
+[DAY_6]
+SEX
+
+[CAT_HF]
+Vamos roubar um banco de verdade.
+
+[DESERT2]
+Sequestro
+
+[CRED230]
+Carl Johnson
+
+[STAT275]
+Melhor tempo em Badlands B
+
+[CRED469]
+SBMYRI
+
+[RESTART]
+Iniciando novo jogo. Aguarde...
+
+[STAT028]
+Distancia percorrida na esteira
+
+[PLA_21]
+SAIR
+
+[CARDB1]
+Modificacoes de carros (LS)
+
+[NECKHA]
+Corrente de folhas
+
+[MONTH8]
+Ago
+
+[MTOR06K]
+OK, OK, eu vou...
+
+[DUMPER]
+Dumper
+
+[MCAT02A]
+Olaaa!
+
+[GF_0042]
+Voce e o cara! Ah, sim! Voce e o cara!
+
+[MSWE07H]
+Ninguem vai te respeitar se voce nao representar sua quebrada!
+
+[ANR_37]
+~s~Booth1
+
+[LGDASI]
+Alien Side Skirts
+
+[MMILL1G]
+Todos concordam, entao: Carl Johnson e um merda. Ate mais, Carl!
+
+[#27D7DACA]
+CLASSIC
+
+[STRIP]
+A Strip
+
+[STAT292]
+Melhor posicao em Manobras no Deserto
+
+[CRED338]
+BFYPRO
+
+[CUT117]
+Kaizo M (YouTube)~n~Check Forum Mix mods for more info.~n~~n~Anyone asking or talking about this mod on the main YouTube channel on videos not related to the mod will be blocked.
+
+[#2825622D]
+Resultados
+
+[DNC_007]
+~w~Certo
+
+[ST1_12]
+Gire o tambor com cuidado, escute atentamente os cliques e preste atencao a qualquer vibracao irregular
+
+[STAT120]
+Pessoas mortas por outros
+
+[VERO]
+Praia de Verona
+
+[LG_45]
+Encontro na discoteca
+
+[NECKAFR]
+Africa Pendant
+
+[#2875EE6F]
+Placing your thumb on the lower left corner of the screen will show an analog stick. Sensitivity can be set in the Redefine Controls Menu.
+
+[CATX_UB]
+Idiota, Carl, idiota!
+
+[CUT19]
+~r~O jogador dois foi morto
+
+[BLISTAC]
+Blista Compact
+
+[MSAL02B]
+Seu traidor miseravel, seu pedaço de merda!
+
+[CESX_AF]
+Entra, CJ, rapido!
+
+[MJET_2F]
+Nao oficial, quer dizer, 'ilegal', certo?
+
+[FURNDES]
+Tableau
+
+[#28F12821]
+Carro flutuante
+
+[BRDROF2]
+Slamin Roof
+
+[SEXGOD]
+Agenciamento concluido! Agora as prostitutas pagarao a VOCE para se relacionar com elas!
+
+[IE07]
+~r~Voce nao tem dinheiro suficiente!
+
+[CRED486]
+OMONOOD
+
+[GLENSHI]
+Glendale
+
+[#294308F4]
+Millie esta ligando. Pressione ~m~~widget_phone~ para atender o celular.
+
+[GENWH6]
+Roda off-road
+
+[MTOR06C]
+Voce quer seu irmao fora da cadeia?
+
+[SFHSB2]
+Casa
+
+[BLDVH]
+Vinyl Hardtop
+
+[BIGE]
+'A Grande Orelha'
+
+[GF_4B]
+Como quiser, a perda e sua, babaca!
+
+[CRED082]
+Use a katana normalmente para usar o mod. Voce tambem pode tentar acoes como bloquear ataques e movimentos aprendidos.
+
+[MMICH9D]
+Venha me buscar, CJ, venha me buscar! Estou com saudade, cara!
+
+[#298F30AE]
+Jogar como Jezz
+
+[STAT020]
+Orcamento com comida
+
+[CRED065]
+OFTEST (exit)
+
+[SET1EN]
+Configuracao 1. Ativada.
+
+[#299AF4F9]
+Pressione ~m~~widget_mission_start_vigilante~ para ativar as missoes de paramedico.
+
+[RACE21]
+Servico militar
+
+[5_OR_15]
+5 ou 15
+
+[8POKER]
+Carta
+
+[CRED238]
+Big Bear
+
+[BLADE]
+Blade
+
+[CRED461]
+WMYBAR
+
+[MSWE09G]
+Hora de montar, CJ!
+
+[STAT220]
+Melhor tempo na pista de terra
+
+[SMOX_BB]
+Ei, calma ai!
+
+[CRED265]
+Barbara Hot Coffee 2
+
+[#2A25137C]
+Salvamento no ponto de controle indisponivel
+
+[#2A2F496C]
+Continuar
+
+[CRED038]
+Clubes de striptease/bordeis
+
+[#2A63E891]
+2
