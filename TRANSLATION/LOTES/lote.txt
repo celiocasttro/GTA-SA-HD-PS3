@@ -1,32 +1,32 @@
 [#18D954F3]
-ON FOOT CONTROLS
+CONTROLES A PE
 
 [ANR_42]
-Round 2 Passed!
+Rodada 2 concluida!
 
 [MMILL6B]
-Well hi, Millie! Don't move yo'sweet ass, I'm coming right over!
+Ola, Millie! Nao saia dai, estou indo te ver agora!
 
 [GF_0037]
-Take your girl through areas she might like and watch your speed.
+Leve sua garota a lugares de que ela goste e cuidado com a velocidade.
 
 [SUTR1BL]
-Black Pants
+Calca preta
 
 [TH]
 TH
 
 [#1923676A]
-Create New Game Data
+Criar novos dados de jogo
 
 [GYM1_1B]
-You have reached your limit for today, come back tomorrow!
+Voce atingiu seu limite de hoje. Volte amanha!
 
 [GW_PROV]
-~w~You have provoked a gang war
+~w~Voce provocou uma guerra de gangues
 
 [W_LEND3]
-The house recognises sir's need for credit.
+A casa reconhece que o senhor precisa de credito.
 
 [CUT64]
 FARL_5A
@@ -53,7 +53,7 @@ Hydra
 Lil' Probe Inn
 
 [CRED118]
-Change game speed
+Alterar velocidade do jogo
 
 [BURMED]
 Beef Tower
@@ -62,142 +62,142 @@ Beef Tower
 WOOZIE1
 
 [BANDA18]
-Black Rag
+Pano preto
 
 [MCES04A]
-Cesar, it's me.
+Cesar, sou eu.
 
 [CAT_OC]
-Is that all you care about? Money?
+E so com isso que voce se importa? Dinheiro?
 
 [CRED345]
 HMORI
 
 [FESZ_QQ]
-Are you sure you want to start a new game?
+Tem certeza de que deseja iniciar um novo jogo?
 
 [ST_LAB0]
-Biggest gang
+Maior gangue
 
 [STAT300]
-Best time in Whirly Bird Waypoint
+Melhor tempo no ponto de controle do Whirly Bird
 
 [CRED541]
 LAEMT1
 
 [CUT137]
-Helicopters
+Helicopteros
 
 [CRED318]
 DWMOLC2
 
 [FEC_AST]
-Asterisk
+Asterisco
 
 [POLICE4]
-LVPD HQ
+Quartel-general da policia de Las Venturas
 
 [GF_H010]
-Barbara really likes you now... She has left you her car keys!
+Barbara gosta muito mais de voce agora... Ela deixou as chaves do carro com voce!
 
 [SAVEX1]
-Chromer Exhaust
+Escapamento Chromer
 
 [LG_65]
-Nearest air strip
+Pista de pouso mais proxima
 
 [CRED145]
 James Whitcroft
 
 [CAP42]
-Blue Cap (Back)
+Bone azul (para tras)
 
 [MTRU01J]
-You the police?
+Voce e policial?
 
 [DETONA]
-Remote Explosives
+Explosivos remotos
 
 [MCES01L]
-No hoopties, holmes, just lowriders.
+Nada de carros velhos, parceiro, so lowriders.
 
 [CUT39]
 BCESAR2
 
 [BLHAIR]
-Blonde Hair
+Cabelo loiro
 
 [STOPWAT]
-Stop Watch
+Cronometro
 
 [#1AAFDAD0]
-Tap ~m~~widget_minigame_start~ to use the slot machine $50.
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $50.
 
 [SUTR2BL]
-Tuxedo Pants
+Calca de smoking
 
 [SOLAIR]
 Solair
 
 [HELP44]
-Walk into the red marker to continue. Hold ~m~~widget_sprint~ to sprint.
+Entre no marcador vermelho para continuar. Segure ~m~~widget_sprint~ para correr.
 
 [FED_SCZ]
-Show Cull Zones
+Mostrar zonas de descarte
 
 [SNAKESN]
-Snake Skin
+Estampa de pele de cobra
 
 [FEC_HOR]
-Horn
+Buzina
 
 [CAT_DI]
-If we're upset you say we're hysterical.
+Se ficamos chateadas, voce diz que somos histéricas.
 
 [RATNG20]
-Street Cat
+Gato de rua
 
 [SHRK15A]
-The time for pleasantries is past, Mr. Johnson.
+O tempo das cordialidades acabou, Sr. Johnson.
 
 [TAG_ONE]
-Tags sprayed~n~~1~ out of ~1~
+Pichações feitas~n~~1~ de ~1~
 
 [IE27]
-To import a car go up to the 'Wanted' blackboard.
+Para importar um carro, va ate o quadro 'Procurados'.
 
 [FEC_CDP]
-Controller Type
+Tipo de controle
 
 [FEC_MOV]
-Movement
+Movimento
 
 [MWUZ05F]
-Just get her in the sack, make her happy and grab the card!
+E so levar ela pra cama, deixa-la feliz e pegar o cartao!
 
 [MTOR04C]
-Maybe a tennis court and a pool would help motivate me better.
+Talvez uma quadra de tenis e uma piscina me motivassem mais.
 
 [#1B642454]
-X Sensitivity
+Sensibilidade X
 
 [FEH_MAP]
-Map
+Mapa
 
 [RACE01]
-Little Loop
+Pequeno Circuito
 
 [BCE2_01]
-You stole $~1~
+Voce roubou $~1~
 
 [CRED045]
-Burglary houses (SF)
+Casas assaltadas (SF)
 
 [#1BB43597]
 James Halen
 
 [STAT000]
-Progress made
+Progresso realizado
 
 [CRED441]
 CWFYHB
@@ -224,70 +224,70 @@ RAINY COUNTRYSIDE
 Reload IDE
 
 [TORFB2]
-Slamin Bumper
+Para-choque Slamin
 
 [MTOR04G]
 Yes, actually, you are.
 
 [MWUZ05B]
-Hey, wassup man?
+E ai, cara?
 
 [BMBRSL]
-Round Fog Lamp
+Farol de neblina redondo
 
 [WATCH8]
-Yellow Watch
+Relogio amarelo
 
 [MSWE05D]
-I know we're mourning Moms and all,
+Eu sei que estamos de luto pela nossa mae e tudo mais,
 
 [MOHAWK]
 Mohawk
 
 [TRUX_AB]
-Get in the car, it's a Faraday cage, man!
+Entre no carro, ele funciona como uma gaiola de Faraday, cara!
 
 [IE23]
-~s~This vehicle is not required for export.
+~s~Este veiculo nao e necessario para exportacao.
 
 [FEC_ONF]
-ON FOOT
+A PE
 
 [HELP44B]
-Drive your vehicle onto the red marker.
+Dirija seu veiculo ate o marcador vermelho.
 
 [FEST_BB]
-Bling-bling Scramble:
+Desafio Bling-Bling:
 
 [MZAHN1D]
-You're always 'just about to call' me you cheap bastard!
+Voce sempre esta 'prestes a me ligar', seu miseravel!
 
 [DEBW12]
-CLOUDY VEGAS
+NUBLADO EM LAS VENTURAS
 
 [STAT259]
-Best time in Lowrider Race
+Melhor tempo na corrida de lowriders
 
 [CRED445]
 CWMYFR
 
 [OYST100]
-All oysters collected! Katie, Helena, Barbara and Michelle will always want you back, no matter how undesirable you are!
+Todas as ostras foram coletadas! Katie, Helena, Barbara e Michelle sempre vao querer voce de volta, por mais indesejavel que seja!
 
 [CUT_D17]
 Rifa 1
 
 [CRED041]
-Safe houses (SF)
+Casas seguras (SF)
 
 [STAT004]
-Distance travelled by car
+Distancia percorrida de carro
 
 [#1CD9F18E]
 Thomas Williamson
 
 [FEP_OPT]
-Options
+Opcoes
 
 [10LS]
 Los Santos
@@ -299,100 +299,100 @@ CSDRESS
 Freeway
 
 [BCE2_05]
-~s~You can try again every Monday and Friday.
+~s~Voce pode tentar novamente toda segunda e sexta-feira.
 
 [CRD126A]
 Finlay Duff
 
 [MTRU01N]
-Oh man, Tenpenny. I should have known, that asshole.
+Ah, Tenpenny. Eu devia ter imaginado, aquele babaca.
 
 [CAP46]
-Cap
+Bone
 
 [CRED141]
 Sundram Soosay
 
 [MCES01H]
-I don't know, but if you do want a little extra, there's plenty money to be made racing.
+Nao sei, mas, se quiser ganhar um extra, da para fazer bastante dinheiro com corridas.
 
 [BLDRF1]
-Chromer Bumper
+Para-choque Chromer
 
 [MCES05Q]
-Don't shit with me on this one, I can't lose her, man!
+Nao brinca comigo dessa vez, nao posso perde-la, cara!
 
 [#1D309830]
-Paintjob 1
+Pintura 1
 
 [CRD136A]
 Philip Holden
 
 [LG_61]
-San Fierro Rifa
+Rifa de San Fierro
 
 [MTEN02C]
-We need to meet up someplace quiet and take care of things.
+Precisamos nos encontrar em um lugar tranquilo e resolver as coisas.
 
 [BRDFBM2]
-Slamin Bumper
+Para-choque Slamin
 
 [WEATH19]
-09:00 am
+09:00
 
 [GF_H014]
-You've been spotted by another girlfriend. Quick, shake her off your tail!
+Outra namorada viu voce! Rapido, despiste-a!
 
 [CRED545]
 LVFD1
 
 [DNC_023]
-~w~Slow down!
+~w~Vá mais devagar!
 
 [#1D7CFEC6]
-PAGE UP
+PAGINA ACIMA
 
 [CUT133]
-Use ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ and ~m~~widget_roulette_right~ to select an option.~N~~m~~widget_store_accept~ Spawn~N~~m~~widget_remove_bet~ Get on~N~~m~~widget_place_bet~ Exit~N~~m~~widget_minigame_cancel~ Back
+Use ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ e ~m~~widget_roulette_right~ para selecionar uma opcao.~N~~m~~widget_store_accept~ Criar~N~~m~~widget_remove_bet~ Entrar~N~~m~~widget_place_bet~ Sair~N~~m~~widget_minigame_cancel~ Voltar
 
 [#1D8392AA]
 *
 
 [RATNG24]
-Playa Partner
+Parceiro da quebrada
 
 [CAT_DM]
-That? That was just another day at the office!
+Aquilo? Foi so mais um dia normal de trabalho!
 
 [#1DA6720C]
-Tap ~m~~widget_minigame_start~ to use the slot machine $10.
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $10.
 
 [#1DADEAA1]
-Use the directional buttons or the left stick to select an upgrade. Press ~m~~widget_store_accept~ to continue. Press ~m~~widget_store_cancel~ to quit.
+Use os botoes direcionais ou o analogo esquerdo para selecionar uma melhoria. Pressione ~m~~widget_store_accept~ para continuar. Pressione ~m~~widget_store_cancel~ para sair.
 
 [BMBSSL]
-Square Fog Lamp
+Farol de neblina quadrado
 
 [ELEC2]
-Cheap Electrical
+Eletrica barata
 
 [FEC_LOR]
-Look right
+Olhar para a direita
 
 [CARSO]
 Fort Carson
 
 [#1E1C5F82]
-Use the directional buttons or the left stick to select a color. Press ~m~~widget_store_buy~ to buy. Press ~m~~widget_store_back~ to go back.
+Use os botoes direcionais ou o analogo esquerdo para selecionar uma cor. Pressione ~m~~widget_store_buy~ para comprar. Pressione ~m~~widget_store_back~ para voltar.
 
 [POOL_A]
-Tap ~m~~widget_minigame_start~ to play pool.
+Toque em ~m~~widget_minigame_start~ para jogar sinuca.
 
 [GYM1_E]
-Bench
+Supino
 
 [#1E23813A]
-Open the Main Menu.
+Abrir o menu principal.
 
 [CUT60]
 YouTube: Kaizo M
@@ -401,13 +401,13 @@ YouTube: Kaizo M
 Chappy
 
 [FEC_RL]
-Rotate Left (flying)
+Girar para a esquerda (voando)
 
 [CRED341]
 HFORI
 
 [FEG_DL5]
-All photos
+Todas as fotos
 
 [711S2]
 24-7
@@ -416,40 +416,40 @@ All photos
 SMYST
 
 [CAT_OG]
-That's just it. How little you know.
+E exatamente isso. Voce sabe tao pouco.
 
 [TX_ILL]
-~r~This taxi is trashed. You need a healthy car to start taxi missions.
+~r~Este taxi esta destruido. Voce precisa de um carro em bom estado para iniciar as missoes de taxista.
 
 [CUT87]
 ZERO_1
 
 [STAT159]
-Highest Firefighter Mission level
+Maior nivel da missao de bombeiro
 
 [MCES04E]
-I'm out in the middle of... I don't know...
+Estou no meio de... sei la...
 
 [SULCE]
 X-Flow Exhaust
 
 [MBARB3B]
-Hi Barbara. I'm down for that - pick you up as soon as I can!
+Oi, Barbara. Estou dentro! Vou te buscar assim que puder!
 
 [LAHSB3]
-House
+Casa
 
 [FEC_BSP]
-BSPACE
+ESPACO
 
 [STAT059]
-Time spent on quickest mission
+Tempo gasto na missao mais rapida
 
 [SLARB2]
 Slamin Bullbar
 
 [J_LEND3]
-You may accept an offer of credit from the house, sir.
+O senhor pode aceitar uma oferta de credito da casa.
 
 [CRED241]
 Cesar
@@ -458,7 +458,7 @@ Cesar
 Linden Side
 
 [STAT204]
-Favorite console game
+Jogo de console favorito
 
 [CRED418]
 DNMOLC2
@@ -467,37 +467,37 @@ DNMOLC2
 +
 
 [GYM1_72]
-Weight
+Peso
 
 [STRAP_2]
-Madd Dogg's Rhymes
+Rimas do Madd Dogg
 
 [GF_0033]
-Yes, she wants another date! Soon she will be powerless to resist...
+Sim, ela quer outro encontro! Em breve nao conseguira resistir...
 
 [FEH_SSA]
-CURSORS - MOVE~n~S - SAVE TO FILE
+SETAS - MOVER~n~S - SALVAR NO ARQUIVO
 
 [ANR_46]
-~s~The first to score 20 points will win.
+~s~O primeiro a marcar 20 pontos vence.
 
 [FEC_OKK]
-O.K.
+OK
 
 [FEC_NWE]
-Next weapon/target
+Proxima arma/alvo
 
 [MTOR01J]
-And look what happened to the bitch!
+E olha o que aconteceu com aquela vadia!
 
 [#1FE0CC55]
-Tap ~m~~widget_minigame_start~ to use the slot machine $20.
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $20.
 
 [SWSGST]
-~h~Shotgun Skill~w~ - Gangster level reached. You can now move while in the aiming stance. Lock-on range, accuracy, rate of fire and strafe speed have all increased.
+~h~Habilidade com escopeta~w~ - Nivel gangster alcancado. Agora voce pode se mover enquanto mira. O alcance da trava de mira, a precisao, a cadencia de tiro e a velocidade de deslocamento lateral aumentaram.
 
 [10_R_20]
-10 or 20
+10 ou 20
 
 [CRED630]
 Float Gun (by Ryosuke)
@@ -509,13 +509,13 @@ Mike Toreno
 STUDRAN (exit)
 
 [FEC_CLB]
-Climb
+Escalar
 
 [PLA_25]
-OUT OF ORDER
+FORA DE SERVICO
 
 [FEC_HO3]
-Horn ~A~
+Buzina ~A~
 
 [CRD009A]
 Haisen Train (Unknown Author)
@@ -530,67 +530,67 @@ N.O.E.
 Alien Front Bumper
 
 [#207B7BD6]
-Touch Steering
+Direcao por toque
 
 [STAT271]
-Best time in Into the Country
+Melhor tempo em Interior Adentro
 
 [J_NEM_1]
-I'm sorry sir, you don't have the funds.
+Desculpe, senhor, mas voce nao tem dinheiro suficiente.
 
 [MDEN_9D]
-C'mon, CJ, please! Don't treat me like a ho. I'm a homegirl, not a ho. Come on.
+Vamos, CJ, por favor! Nao me trate como uma vadia. Sou uma garota da quebrada, nao uma vadia. Vamos.
 
 [#209212B0]
-Flight Secondary Weapon
+Arma secundaria de voo
 
 [STAT296]
-Best time in World War Aces
+Melhor tempo em Ases da Guerra Mundial
 
 [MMILL1C]
-What? Why? What I do?
+O que? Por que? O que eu fiz?
 
 [ANR_33]
-~s~In this round there will only be one target.
+~s~Nesta rodada havera apenas um alvo.
 
 [MCAT02E]
-You better hope I don't make testicle kebabs when you arrive!
+E melhor torcer para eu nao fazer espetinhos de testiculo quando voce chegar!
 
 [BURG_18]
-Tattoo
+Tatuagem
 
 [FET_DEF]
-Restore Defaults
+Restaurar padroes
 
 [CUT15]
-Accessory C
+Acessorio C
 
 [B_NUM12]
-Red - 12
+Vermelho - 12
 
 [#2108E372]
-Angles Camera to Vehicle's Left Side.
+Posiciona a camera no lado esquerdo do veiculo.
 
 [MONINT]
-Montgomery Intersection
+Cruzamento de Montgomery
 
 [WRCNT2E]
-The controller connected to controller port 2 is an unsupported controller. Grand Theft Auto: San Andreas requires an analog controller.
+O controle conectado a porta 2 nao e compativel. Grand Theft Auto: San Andreas requer um controle analogico.
 
 [BJ_LW]
-Player Loses, Player Wins
+Jogador perde, jogador vence
 
 [MJET_2J]
-Thought you might, y'know, like to know.
+Achei que voce gostaria de saber, entende.
 
 [CAT_HB]
-Yeah, that's cool. But we can also play for some real money.
+Beleza. Mas tambem podemos apostar dinheiro de verdade.
 
 [MHEL_5A]
 Carl, it's Helena! You think you can show me a good time? You naughty little man!
 
 [DAY_2]
-MON
+SEG
 
 [CRED334]
 OMYRI
