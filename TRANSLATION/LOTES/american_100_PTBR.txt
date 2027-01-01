@@ -1797,3 +1797,603 @@ Toque em ~m~~widget_camera~ para mudar a visao. Toque em ~m~~widget_minigame_can
 
 [HASH]
 Hashbury
+
+[#18D954F3]
+CONTROLES A PE
+
+[ANR_42]
+Rodada 2 concluida!
+
+[MMILL6B]
+Ola, Millie! Nao saia dai, estou indo te ver agora!
+
+[GF_0037]
+Leve sua garota a lugares de que ela goste e cuidado com a velocidade.
+
+[SUTR1BL]
+Calca preta
+
+[TH]
+TH
+
+[#1923676A]
+Criar novos dados de jogo
+
+[GYM1_1B]
+Voce atingiu seu limite de hoje. Volte amanha!
+
+[GW_PROV]
+~w~Voce provocou uma guerra de gangues
+
+[W_LEND3]
+A casa reconhece que o senhor precisa de credito.
+
+[CUT64]
+FARL_5A
+
+[ST_PR10]
+Red Baron
+
+[GYM1_A]
+LS GYM(GYMLS-PD)
+
+[ELECTRC]
+Schnidt & Priss
+
+[LG_38]
+Toreno
+
+[ROCE]
+Roca Escalante
+
+[HYDRA]
+Hydra
+
+[UFOBAR]
+Lil' Probe Inn
+
+[CRED118]
+Alterar velocidade do jogo
+
+[BURMED]
+Beef Tower
+
+[CUT83]
+WOOZIE1
+
+[BANDA18]
+Pano preto
+
+[MCES04A]
+Cesar, sou eu.
+
+[CAT_OC]
+E so com isso que voce se importa? Dinheiro?
+
+[CRED345]
+HMORI
+
+[FESZ_QQ]
+Tem certeza de que deseja iniciar um novo jogo?
+
+[ST_LAB0]
+Maior gangue
+
+[STAT300]
+Melhor tempo no ponto de controle do Whirly Bird
+
+[CRED541]
+LAEMT1
+
+[CUT137]
+Helicopteros
+
+[CRED318]
+DWMOLC2
+
+[FEC_AST]
+Asterisco
+
+[POLICE4]
+Quartel-general da policia de Las Venturas
+
+[GF_H010]
+Barbara gosta muito mais de voce agora... Ela deixou as chaves do carro com voce!
+
+[SAVEX1]
+Escapamento Chromer
+
+[LG_65]
+Pista de pouso mais proxima
+
+[CRED145]
+James Whitcroft
+
+[CAP42]
+Bone azul (para tras)
+
+[MTRU01J]
+Voce e policial?
+
+[DETONA]
+Explosivos remotos
+
+[MCES01L]
+Nada de carros velhos, parceiro, so lowriders.
+
+[CUT39]
+BCESAR2
+
+[BLHAIR]
+Cabelo loiro
+
+[STOPWAT]
+Cronometro
+
+[#1AAFDAD0]
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $50.
+
+[SUTR2BL]
+Calca de smoking
+
+[SOLAIR]
+Solair
+
+[HELP44]
+Entre no marcador vermelho para continuar. Segure ~m~~widget_sprint~ para correr.
+
+[FED_SCZ]
+Mostrar zonas de descarte
+
+[SNAKESN]
+Estampa de pele de cobra
+
+[FEC_HOR]
+Buzina
+
+[CAT_DI]
+Se ficamos chateadas, voce diz que somos histéricas.
+
+[RATNG20]
+Gato de rua
+
+[SHRK15A]
+O tempo das cordialidades acabou, Sr. Johnson.
+
+[TAG_ONE]
+Pichações feitas~n~~1~ de ~1~
+
+[IE27]
+Para importar um carro, va ate o quadro 'Procurados'.
+
+[FEC_CDP]
+Tipo de controle
+
+[FEC_MOV]
+Movimento
+
+[MWUZ05F]
+E so levar ela pra cama, deixa-la feliz e pegar o cartao!
+
+[MTOR04C]
+Talvez uma quadra de tenis e uma piscina me motivassem mais.
+
+[#1B642454]
+Sensibilidade X
+
+[FEH_MAP]
+Mapa
+
+[RACE01]
+Pequeno Circuito
+
+[BCE2_01]
+Voce roubou $~1~
+
+[CRED045]
+Casas assaltadas (SF)
+
+[#1BB43597]
+James Halen
+
+[STAT000]
+Progresso realizado
+
+[CRED441]
+CWFYHB
+
+[CUT_D13]
+Balla
+
+[BRUJA]
+Las Brujas
+
+[STWE004]
+Shotgun
+
+[AMMUN]
+Ammu-Nation
+
+[CRED218]
+Page 30
+
+[DEBW16]
+RAINY COUNTRYSIDE
+
+[FED_RID]
+Reload IDE
+
+[TORFB2]
+Para-choque Slamin
+
+[MTOR04G]
+Yes, actually, you are.
+
+[MWUZ05B]
+E ai, cara?
+
+[BMBRSL]
+Farol de neblina redondo
+
+[WATCH8]
+Relogio amarelo
+
+[MSWE05D]
+Eu sei que estamos de luto pela nossa mae e tudo mais,
+
+[MOHAWK]
+Mohawk
+
+[TRUX_AB]
+Entre no carro, ele funciona como uma gaiola de Faraday, cara!
+
+[IE23]
+~s~Este veiculo nao e necessario para exportacao.
+
+[FEC_ONF]
+A PE
+
+[HELP44B]
+Dirija seu veiculo ate o marcador vermelho.
+
+[FEST_BB]
+Desafio Bling-Bling:
+
+[MZAHN1D]
+Voce sempre esta 'prestes a me ligar', seu miseravel!
+
+[DEBW12]
+NUBLADO EM LAS VENTURAS
+
+[STAT259]
+Melhor tempo na corrida de lowriders
+
+[CRED445]
+CWMYFR
+
+[OYST100]
+Todas as ostras foram coletadas! Katie, Helena, Barbara e Michelle sempre vao querer voce de volta, por mais indesejavel que seja!
+
+[CUT_D17]
+Rifa 1
+
+[CRED041]
+Casas seguras (SF)
+
+[STAT004]
+Distancia percorrida de carro
+
+[#1CD9F18E]
+Thomas Williamson
+
+[FEP_OPT]
+Opcoes
+
+[10LS]
+Los Santos
+
+[CRED618]
+CSDRESS
+
+[RACE05]
+Freeway
+
+[BCE2_05]
+~s~Voce pode tentar novamente toda segunda e sexta-feira.
+
+[CRD126A]
+Finlay Duff
+
+[MTRU01N]
+Ah, Tenpenny. Eu devia ter imaginado, aquele babaca.
+
+[CAP46]
+Bone
+
+[CRED141]
+Sundram Soosay
+
+[MCES01H]
+Nao sei, mas, se quiser ganhar um extra, da para fazer bastante dinheiro com corridas.
+
+[BLDRF1]
+Para-choque Chromer
+
+[MCES05Q]
+Nao brinca comigo dessa vez, nao posso perde-la, cara!
+
+[#1D309830]
+Pintura 1
+
+[CRD136A]
+Philip Holden
+
+[LG_61]
+Rifa de San Fierro
+
+[MTEN02C]
+Precisamos nos encontrar em um lugar tranquilo e resolver as coisas.
+
+[BRDFBM2]
+Para-choque Slamin
+
+[WEATH19]
+09:00
+
+[GF_H014]
+Outra namorada viu voce! Rapido, despiste-a!
+
+[CRED545]
+LVFD1
+
+[DNC_023]
+~w~Vá mais devagar!
+
+[#1D7CFEC6]
+PAGINA ACIMA
+
+[CUT133]
+Use ~m~~widget_roulette_up~ ~m~~widget_roulette_left~ ~m~~widget_roulette_down~ e ~m~~widget_roulette_right~ para selecionar uma opcao.~N~~m~~widget_store_accept~ Criar~N~~m~~widget_remove_bet~ Entrar~N~~m~~widget_place_bet~ Sair~N~~m~~widget_minigame_cancel~ Voltar
+
+[#1D8392AA]
+*
+
+[RATNG24]
+Parceiro da quebrada
+
+[CAT_DM]
+Aquilo? Foi so mais um dia normal de trabalho!
+
+[#1DA6720C]
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $10.
+
+[#1DADEAA1]
+Use os botoes direcionais ou o analogo esquerdo para selecionar uma melhoria. Pressione ~m~~widget_store_accept~ para continuar. Pressione ~m~~widget_store_cancel~ para sair.
+
+[BMBSSL]
+Farol de neblina quadrado
+
+[ELEC2]
+Eletrica barata
+
+[FEC_LOR]
+Olhar para a direita
+
+[CARSO]
+Fort Carson
+
+[#1E1C5F82]
+Use os botoes direcionais ou o analogo esquerdo para selecionar uma cor. Pressione ~m~~widget_store_buy~ para comprar. Pressione ~m~~widget_store_back~ para voltar.
+
+[POOL_A]
+Toque em ~m~~widget_minigame_start~ para jogar sinuca.
+
+[GYM1_E]
+Supino
+
+[#1E23813A]
+Abrir o menu principal.
+
+[CUT60]
+YouTube: Kaizo M
+
+[ST_PR14]
+Chappy
+
+[FEC_RL]
+Girar para a esquerda (voando)
+
+[CRED341]
+HFORI
+
+[FEG_DL5]
+Todas as fotos
+
+[711S2]
+24-7
+
+[CRED518]
+SMYST
+
+[CAT_OG]
+E exatamente isso. Voce sabe tao pouco.
+
+[TX_ILL]
+~r~Este taxi esta destruido. Voce precisa de um carro em bom estado para iniciar as missoes de taxista.
+
+[CUT87]
+ZERO_1
+
+[STAT159]
+Maior nivel da missao de bombeiro
+
+[MCES04E]
+Estou no meio de... sei la...
+
+[SULCE]
+X-Flow Exhaust
+
+[MBARB3B]
+Oi, Barbara. Estou dentro! Vou te buscar assim que puder!
+
+[LAHSB3]
+Casa
+
+[FEC_BSP]
+ESPACO
+
+[STAT059]
+Tempo gasto na missao mais rapida
+
+[SLARB2]
+Slamin Bullbar
+
+[J_LEND3]
+O senhor pode aceitar uma oferta de credito da casa.
+
+[CRED241]
+Cesar
+
+[LDS]
+Linden Side
+
+[STAT204]
+Jogo de console favorito
+
+[CRED418]
+DNMOLC2
+
+[#1F750664]
++
+
+[GYM1_72]
+Peso
+
+[STRAP_2]
+Rimas do Madd Dogg
+
+[GF_0033]
+Sim, ela quer outro encontro! Em breve nao conseguira resistir...
+
+[FEH_SSA]
+SETAS - MOVER~n~S - SALVAR NO ARQUIVO
+
+[ANR_46]
+~s~O primeiro a marcar 20 pontos vence.
+
+[FEC_OKK]
+OK
+
+[FEC_NWE]
+Proxima arma/alvo
+
+[MTOR01J]
+E olha o que aconteceu com aquela vadia!
+
+[#1FE0CC55]
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niqueis: $20.
+
+[SWSGST]
+~h~Habilidade com escopeta~w~ - Nivel gangster alcancado. Agora voce pode se mover enquanto mira. O alcance da trava de mira, a precisao, a cadencia de tiro e a velocidade de deslocamento lateral aumentaram.
+
+[10_R_20]
+10 ou 20
+
+[CRED630]
+Float Gun (by Ryosuke)
+
+[FAR_3]
+Mike Toreno
+
+[CRED069]
+STUDRAN (exit)
+
+[FEC_CLB]
+Escalar
+
+[PLA_25]
+FORA DE SERVICO
+
+[FEC_HO3]
+Buzina ~A~
+
+[CRD009A]
+Haisen Train (Unknown Author)
+
+[CRED234]
+Ryder
+
+[DESERT6]
+N.O.E.
+
+[STRAFF]
+Alien Front Bumper
+
+[#207B7BD6]
+Direcao por toque
+
+[STAT271]
+Melhor tempo em Interior Adentro
+
+[J_NEM_1]
+Desculpe, senhor, mas voce nao tem dinheiro suficiente.
+
+[MDEN_9D]
+Vamos, CJ, por favor! Nao me trate como uma vadia. Sou uma garota da quebrada, nao uma vadia. Vamos.
+
+[#209212B0]
+Arma secundaria de voo
+
+[STAT296]
+Melhor tempo em Ases da Guerra Mundial
+
+[MMILL1C]
+O que? Por que? O que eu fiz?
+
+[ANR_33]
+~s~Nesta rodada havera apenas um alvo.
+
+[MCAT02E]
+E melhor torcer para eu nao fazer espetinhos de testiculo quando voce chegar!
+
+[BURG_18]
+Tatuagem
+
+[FET_DEF]
+Restaurar padroes
+
+[CUT15]
+Acessorio C
+
+[B_NUM12]
+Vermelho - 12
+
+[#2108E372]
+Posiciona a camera no lado esquerdo do veiculo.
+
+[MONINT]
+Cruzamento de Montgomery
+
+[WRCNT2E]
+O controle conectado a porta 2 nao e compativel. Grand Theft Auto: San Andreas requer um controle analogico.
+
+[BJ_LW]
+Jogador perde, jogador vence
+
+[MJET_2J]
+Achei que voce gostaria de saber, entende.
+
+[CAT_HB]
+Beleza. Mas tambem podemos apostar dinheiro de verdade.
+
+[MHEL_5A]
+Carl, it's Helena! You think you can show me a good time? You naughty little man!
+
+[DAY_2]
+SEG
+
+[CRED334]
+OMYRI
+
+[BANDAN7]
+Red Rag Back
