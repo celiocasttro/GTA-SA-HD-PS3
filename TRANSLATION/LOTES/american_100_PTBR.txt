@@ -4798,3 +4798,603 @@ Quer comprar umas coisas?
 [PIMP]
 Cafetao
 
+[CRED029]
+Mulholland 24/7
+
+[MZER02J]
+Nao se preocupe com isso.
+
+[JUMP1]
+Telhado do Caligula
+
+[JSTCE]
+Escapamento X-Flow
+
+[MROS03N]
+Sim, sim, como voce quiser, cara, mas veja bem.
+
+[TUG]
+Tug
+
+[B_NMB_2]
+Nao ha mais apostas, senhoras e senhores, por favor.
+
+[MWUZ03J]
+E o Cassino Four Dragons, em Las Venturas.
+
+[OY_ALL]
+Todas as ostras encontradas!
+
+[MCAT06E]
+Acho que voce ligou para o numero errado.
+
+[ANSWER0]
+Project Kaizo
+
+[BC4_2]
+~s~Voce precisa de um carro para participar da corrida.
+
+[#44E360F9]
+Espaco vazio
+
+[CRED293]
+MALE01
+
+[PANOP]
+O Panopticon
+
+[BASKA]
+Colete Dribblers
+
+[BB_16]
+~s~Atire a partir do ~y~marcador~s~.
+
+[FE_HLPH]
+~x~ Selecionar
+
+[GF_1AN]
+Nao, obrigado.
+
+[CRED393]
+CSBLUE3
+
+[FEP_BRI]
+Cueca
+
+[#453B8A27]
+Tem certeza? Pressione ~m~~widget_store_accept~ para sair. Pressione ~m~~widget_store_cancel~ para voltar a dancar.
+
+[WHEEL07]
+BONUS DE EMPINADA: $ ~1~ Distancia: ~1~ pes Tempo: ~1~ segundos
+
+[GOATEE]
+Cesar & Goatee
+
+[CUT55]
+DESERT9
+
+[FEH_DIS]
+Tela
+
+[MCES09G]
+Pilotos de rua de San Fierro.
+
+[ST1_9]
+3o numero: ~1~
+
+[CRED129]
+Conseguir todos os trofeus
+
+[LG_09]
+Catalina
+
+[CRED374]
+VHFYST
+
+[INTROB]
+~s~Suba na bicicleta.
+
+[HUNTER]
+Hunter
+
+[STAT331]
+Gangue mais forte
+
+[FEC_SLK]
+SCROLL LOCK
+
+[CAT_LB]
+Cala a porra da boca. Pra casa! Covarde!
+
+[MHEL_1A]
+Urinar
+
+[#45FD3A6D]
+Pressione ~m~~widget_minigame_start~ para usar a maquina caça-niquel: $5.
+
+[MTEN01F]
+Voce so estara ocupado se estiver fazendo algo por nos, entendeu?
+
+[SUT1GRY]
+Jaqueta cinza
+
+[#460ADD71]
+Toque em ~m~~widget_minigame_start~ para usar a maquina caça-niquel: $1.
+
+[CRED329]
+OFOST
+
+[BUS]
+Onibus
+
+[STEAL_5]
+Ferimentos por perfuracao
+
+[ROUWAGE]
+Aposta
+
+[FEC_FIR]
+Atirar
+
+[DNC_016]
+~w~Voce e rapido!
+
+[CUT106]
+Algo deu errado. Tente criar o jogador 2 pelo menu.
+
+[G_OPEN1]
+Hoje em dia dao carteira de piloto para qualquer um!
+
+[STAT131]
+Total de estrelas de procurado obtidas
+
+[MCES02M]
+Bengala
+
+[FAGGIO]
+Faggio
+
+[LG_54]
+Amigo
+
+[GF_3AN]
+Nao, obrigado.
+
+[CUT08]
+Namoradas
+
+[PAPER]
+Departamento de Planejamento
+
+[RING]
+O Bolso do Palhaco
+
+[SBOFAT3]
+~h~Gordura corporal~w~ - Aumentou. Voce esta obeso.
+
+[MJET_3G]
+Sim, e uma otima ideia, cara. Vou dar uma olhada nisso.
+
+[#46CABD7E]
+Pressione ~m~~widget_black_jack_hit~ para pedir carta. Pressione ~m~~widget_black_jack_stand~ para parar. Pressione ~m~~widget_minigame_cancel~ para sair.
+
+[CAT_GH]
+Voce sabe por que ajo assim.
+
+[RATNG11]
+Destruidor
+
+[CARMOD1]
+TransFender
+
+[DEAGLE]
+Desert Eagle
+
+[12BNDIT]
+Masks
+
+[MSWE06A]
+Yeah?
+
+[CRED497]
+SBMOCD
+
+[HAIRSTY]
+Penteado
+
+[IE16]
+Domingo
+
+[FEC_ZIN]
+Aproximar zoom
+
+[RD]
+RD
+
+[SVSFSM]
+Esconderijo
+
+[#4724D2B3]
+Pressione ~m~~widget_mission_start~ para jogar Roleta. Aposta maxima: $1.000
+
+[FED_RDB]
+SOMENTE MARCADORES
+
+[BURG_05]
+Invencivel
+
+[MWUZ06G]
+Que porra? Como?
+
+[MTOR07B]
+Carl, aprenda a pilotar.
+
+[GF_2AN]
+Nao, obrigado.
+
+[J_WINS3]
+O senhor esta numa sequencia de vitorias!
+
+[CRED093]
+Pressione ~m~~widget_brake~ + ~m~~widget_remove_bet~ para comecar a voar, ~m~~widget_roulette_left~ e ~m~~widget_roulette_right~ para alterar a barra de potencia e ~m~~widget_roulette_up~ para mudar a animacao de voo.
+
+[LA1FIN1]
+Reunindo as Familias
+
+[7CROSS3]
+Cross
+
+[CRED074]
+Sem assento? Sem problema!
+
+[#478CDACD]
+/
+
+[EYEPCH]
+Tapa-olho
+
+[GYM1_9]
+60 libras
+
+[STAT031]
+Orcamento para cabeleireiro
+
+[SHOTGN1]
+Escopeta
+
+[FED_DSR]
+Depurar requisicoes de streaming
+
+[BAR1]
+Clube
+
+[BLADBEA]
+Careca e barba
+
+[FEC_VIB]
+Vibracao
+
+[BARBER3]
+Barbeiro
+
+[MZAHN2A]
+Ei, Carl, aqui e a Katie. Quer sair para fazer alguma coisa? Estou entediada.
+
+[CRED229]
+Mike Hong
+
+[MSWE08F]
+o dinheiro dele vai valer mais do que nossa reputacao.
+
+[#47E8B608]
+\
+
+[CRED470]
+SOMYRI
+
+[FLINTI]
+Cruzamento de Flint
+
+[DEAL1N]
+Vai se foder e morrer!
+
+[FEC_UPA]
+CIMA
+
+[RATNG19]
+Otario
+
+[BUYPRO]
+Propriedade comprada!
+
+[MSWE12P]
+Farei o que for preciso.
+
+[MPAGE5]
+PAGINA 2 DAS CUTSCENES
+
+[A_TIME]
++~1~ segundos
+
+[#4846F7D1]
+Escalar automaticamente
+
+[BJ_1E]
+Tap ~m~~widget_minigame_start~ to play Blackjack. Max Wager $1,000,000
+
+[CUT_D2]
+Beach girl
+
+[#487926BC]
+Aproximar a camera.
+
+[MCES02E]
+Taco de beisebol
+
+[STAT139]
+Distancia maxima de salto INSANO
+
+[RIE]
+Randolph Industrial Estate
+
+[FEC_PTT]
+Alvo anterior
+
+[PIZLOW]
+Buster
+
+[FEC_LFA]
+ESQUERDA
+
+[MTRU02C]
+Mas tome cuidado, cara. Tem gente ouvindo a gente.
+
+[MHRZ01G]
+Vai se foder, sua vadia!
+
+[B_THX_2]
+Obrigado por jogar, senhor.
+
+[CRED993]
+Surian Christopher Soosay
+
+[RYDX_AB]
+Entra ai.
+
+[W_NUM23]
+Vermelho - 23
+
+[CRED321]
+HMYRI
+
+[STAT264]
+Melhor colocacao no Circuito da Cidade
+
+[CUTTEST]
+(CUTTEST)
+
+[CRED221]
+Page 33
+
+[MJIZ02B]
+T-Bone esta esperando por voce e nao para de falar no meu ouvido!
+
+[GYM1_12]
+120 libras
+
+[CRED478]
+CWMYHB2
+
+[MSWE08N]
+Muito amor, irmao.
+
+[PDOMES2]
+As Cupulas do Prazer
+
+[STAT039]
+Maior perda em apostas
+
+[PROTRA1]
+Tenis vermelhos
+
+[GYM1_1]
+forca
+
+[PILL]
+Pilgrim
+
+[CRED625]
+Mods
+
+[HAIRCHO]
+Barbearias
+
+[MTOR07J]
+aquele foi meu ultimo discurso motivacional, entendeu? Estou sendo espiritual demais para voce, Carl?
+
+[ANR_26]
+AK47 ~n~Round 1
+
+[GF_0053]
+O que ela quer dizer com 'nao estar em forma'? E o que aconteceu com 'ter bom senso de humor'?
+
+[HAUL]
+Arvore caída
+
+[STAT283]
+Melhor tempo na San Fierro Fastlane
+
+[#49F4EEFF]
+F10
+
+[SVLASM]
+Safe House
+
+[DUMBELL]
+Va ate o icone do halter (mostrado no radar) e conheca a academia.
+
+[MSWE03D]
+Animacoes
+
+[CEMENT]
+Caminhao de cimento
+
+[FEM_SL1]
+Empty Slot
+
+[MWUZ03B]
+Carl, aqui e o Woozie!
+
+[FLSAS]
+Aerofolio Alien
+
+[MOHAKBE]
+Moicano e barba
+
+[COHEAT2]
+Tenis vermelhos de cano alto
+
+[MZER02B]
+Carl! Aqui e o Zero!
+
+[CAM_001]
+Toque em ~m~~widget_phone~ para tirar uma foto.
+
+[STAT064]
+Respeito total
+
+[CRED021]
+Portland
+
+[CRD120A]
+Ben Barclay
+
+[MROS03F]
+Bom pra caralho! Incrivel pra caralho!
+
+[USJ_ALL]
+TODAS AS MANOBRAS UNICAS CONCLUIDAS!
+
+[STAT239]
+Membros de gangues inimigas mortos
+
+[MZAHN7D]
+Ei, CJ, aqui e a Katie. Me leve para sair, me leve para sair!
+
+[CAT_PD]
+Ela, ela realmente me amava, e seu coracao vai se partir em dois.
+
+[CRED425]
+HFYBE
+
+[SUIT1]
+Jaqueta vermelha
+
+[FEC_SLC]
+Jogo salvo corrompido
+
+[TATTOO3]
+Estudio de tatuagem
+
+[SHOEDR1]
+Sapatos pretos
+
+[#4B0D97F1]
+Controle alternativo de voo para a direita
+
+[GLASS5]
+Oculos aviador
+
+[WOF_02]
+Premios ganhos $~1~
+
+[FEC_UMS]
+Use apenas uma tecla do mouse, por favor.
+
+[MTG01F]
+Estou preparando um carro com explosivos para voce destruir a fabrica de crack!
+
+[CRED525]
+BIKERB
+
+[STAT164]
+Colete
+
+[CAP26]
+Chapeu de caminhoneiro
+
+[CRED121]
+Pressione ~m~~widget_roulette_left~ para criar uma rampa de salto.
+
+[MKND01H]
+Isso nao vai ajudar voce, PERDEDOR!
+
+[LG_01]
+Posicao do jogador
+
+[PISTSL]
+9mm silenciada
+
+[MCES09O]
+Pegue um carro rapido e encontre a mim e Kendl logo ao sul de Montgomery.
+
+[STAT183]
+Numero de carros roubados
+
+[COP_M3]
+TROVAO MARROM
+
+[J_DW_1]
+Desculpe, senhor, a banca venceu!
+
+[RATNG44]
+Monstro
+
+[MSWE13D]
+A noticia se espalhou pelas ruas e os caras nao gostaram.
+
+[VP02]
+FICHA: $~1~
+
+[#4BFF1C53]
+Toque em ~m~~widget_store_buy~ para comprar. Toque em ~m~~widget_store_back~ para voltar.
+
+[LG_05]
+Big Smoke
+
+[STAT160]
+Habilidade de direcao
+
+[#4C35D270]
+X Indica um possivel conflito de teclas.
+
+[CRED125]
+Segredos do Project Kaizo ~n~~1~ de 16
+
+[MTG01B]
+CJ?
+
+[GROOVE]
+Corte Groove
+
+[CRED521]
+VBFYST2
+
+[WOF_06]
+Toque em ~m~~widget_mission_start~ para jogar a Roda da Fortuna.
+
+[GLASS1]
+Oculos escuros pretos
+
+[CRED378]
+WMYJG
+
+[VP06]
+ROYAL FLUSH
+
+[RATNG40]
+Soldado
+
+[#4CAB2226]
+Classico
+
