@@ -26,7 +26,7 @@ Grove
 Propriedade a venda
 
 [MCES05A]
-Eh.
+Heh.
 
 [STAR]
 Cassino Starfish
@@ -35,10 +35,10 @@ Cassino Starfish
 SYND_4C
 
 [CRED108]
-Sprint infinito
+Corrida infinita
 
 [CAT_NC]
-Nada. So odeio homens.
+Nada. Eu so odeio homens.
 
 [WEATH3]
 Parar o tempo
@@ -83,7 +83,7 @@ Vadia idiota!
 T-Bone Mendez
 
 [DEBW3]
-NEVOA ENSOLARADA EM LS
+NEVOA DE POLUICAO ENSOLARADA EM LS
 
 [BJ_05]
 Sua pontuacao
@@ -113,7 +113,7 @@ Som de San Andreas
 Camiseta Sharps
 
 [MWUZ01K]
-Avise se ouvir alguma coisa.
+Me avise se ouvir alguma coisa.
 
 [UNITY]
 Estacao Unity
@@ -125,7 +125,7 @@ Numero de negocios de drogas realizados
 Toque em ~m~~widget_minigame_start~ para usar esta maquina.
 
 [GF_0027]
-Ela quer dar uma volta. Talvez queira parar em algum lugar...
+Ela quer dar uma volta. Talvez queira estacionar em algum lugar...
 
 [ANR_52]
 AK47 ~n~Rodada 3
@@ -146,7 +146,7 @@ Jogador vence, jogador perde
 Modo de gangue ativo
 
 [SHRK14A]
-Acho que voce nao entendeu, Sr. Johnson: EU QUERO MEU DINHEIRO!
+Acho que voce nao entendeu o recado, Sr. Johnson: EU QUERO MEU DINHEIRO!
 
 [#02434D16]
 Aperte ~m~~widget_swipe_radio_up~ e ~m~~widget_swipe_radio_down~ para trocar de estacao de radio.
@@ -155,7 +155,7 @@ Aperte ~m~~widget_swipe_radio_up~ e ~m~~widget_swipe_radio_down~ para trocar de 
 Controles do teclado
 
 [CATCUT4]
-Made In Heaven
+Feito no Paraiso
 
 [CAT_1]
 Loja de bebidas local
@@ -164,7 +164,7 @@ Loja de bebidas local
 Los Santos
 
 [MTOR05C]
-E, bem, cara, eu ia falar com voce sobre isso porque, sabe, eu...
+Pois e, cara, eu ia falar com voce sobre isso porque, sabe, eu...
 
 [MWUZ04F]
 Te encontro de volta nos Dragons.
@@ -230,7 +230,7 @@ Carros, vans e caminhoes S
 Estacao de radio anterior
 
 [GF_H000]
-Denise agora e sua namorada. Mantenha-a feliz e ela vai te amar. Para leva-la a um encontro, passe na casa dela.
+Denise agora e sua namorada. Mantenha-a feliz e ela vai te amar. Para leva-la a um encontro, basta passar na casa dela.
 
 [CRED308]
 BMYST
@@ -296,7 +296,7 @@ Encontre-os na lanchonete de Dillimore, no condado de Red.
 Calca de moletom
 
 [CAP56]
-Helmut
+Capacete
 
 [CRED151]
 Pagina 2
@@ -329,13 +329,13 @@ Apenas um botao exclusivo do joystick, por favor.
 Desbloquear veiculo
 
 [PIZHIG]
-Full Rack
+Costela inteira
 
 [PROS_03]
 Belo carro
 
 [MSAL01F]
-E voce, er, cuidou daqueles tres problemas?
+E voce, er... cuidou daqueles tres problemas?
 
 [CAT_EM]
 Seja la o que aconteceu, sei o que tenho que fazer.
@@ -428,7 +428,7 @@ Calca esportiva azul
 Orcamento para roupas
 
 [#05CFA774]
-Tempo rapido
+Tempo mais rapido
 
 [OY_ONE]
 Ostras ~1~ de ~1~
