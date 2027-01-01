@@ -1100,7 +1100,7 @@ Merda! Tudo bem, olha, passo ai mais tarde, OK?
 Vamos, Michelle, sou louco por voce, garota!
 
 [CRED000]
-PROJETO KAIZO - TRADUZIDO POR - CELIO CASTRO
+KAIZO 2.2 - TRADUCAO: CELIO CASTRO
 
 [#0FADA459]
 Pressione ~m~~widget_swap_weapons~ para pegar esta arma. Ela substituira qualquer arma que voce tenha do mesmo tipo.
