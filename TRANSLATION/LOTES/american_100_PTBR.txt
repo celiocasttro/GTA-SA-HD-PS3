@@ -1197,3 +1197,603 @@ Aqui esta sua parte, chefao.
 
 [STRCRV]
 Entrada de ar X-Flow no teto
+
+[CUT68]
+GARAG3B
+
+[JEANSBL]
+Calca jeans azul
+
+[LRDW5]
+Trance
+
+[J_REG_2]
+Somente clientes habituais nesta mesa, senhor.
+
+[MWUZ00G]
+Meu pessoal estara esperando uma visita.
+
+[MTOR01B]
+Este e um amigo seu.
+
+[HYDRAU]
+Hidraulica
+
+[AMMUN5]
+Ammu-Nation
+
+[RYDER_3]
+Catalisador
+
+[GF_3C]
+Otimo, vou te ligar. Alias, meu nome e Barbara.
+
+[#11534C2A]
+Mantenha ~m~~widget_place_bet~ pressionado para aumentar a aposta. Mantenha ~m~~widget_remove_bet~ pressionado para diminuir a aposta. Toque em ~m~~widget_minigame_cancel~ para sair.
+
+[SHOP2]
+Pro-Laps
+
+[B_WEEL1]
+Aposta paga $1.
+
+[BURHEAL]
+Refeicao de salada
+
+[#11755946]
+W
+
+[CASINO5]
+Tratamento intensivo
+
+[CRED249]
+Jethro
+
+[SLOT_10]
+Toque em ~m~~widget_mission_start~ para jogar Roleta. Aposta maxima: $1.000.000
+
+[MZAHN4A]
+Oi, sou eu, Katie! Tenho um tempinho livre e queria saber se voce gostaria de sair comigo...
+
+[CLUHIG]
+Refeicao gigante de frango
+
+[CRED410]
+VMAFF2
+
+[FEC_FWE]
+Atirar
+
+[ST_MILE]
+milhas
+
+[MZER01G]
+Talvez eu passe por ai.
+
+[STAT051]
+Maior tempo de persecucao com 5 estrelas ou mais
+
+[HJ_IS]
+BONUS DE MANOBRA INSANA: $~1~
+
+[CRED014]
+Colisao?
+
+[#11D7125A]
+Use movimentos rapidos com o dedo no canto inferior esquerdo da tela para controlar um veiculo.
+
+[#11D888BA]
+Empurre ~m~~widget_ped_move_left~ e ~m~~widget_ped_move_right~ para deslocar seu peso na bicicleta.
+
+[CRIM]
+As pessoas nao conversam com um homem procurado!
+
+[CS2_11]
+~s~ALARMES TOCANDO
+
+[#120B195F]
+RESTAURAR PADRAO
+
+[WIN_TTL]
+Grand Theft Auto SA
+
+[CRED049]
+Entradas secretas
+
+[CRED610]
+VWMYAP
+
+[PONY]
+Pony
+
+[ERISTS1]
+Jaqueta esportiva
+
+[STAT251]
+Melhor tempo de embaixadinhas
+
+[MJIZ01G]
+Com licenca, parceiro, estou recebendo uma ligacao. Arrivederci.
+
+[CRED214]
+Page 26
+
+[FEA_FM6]
+HIP HOP CLASSICO
+
+[GAL_EGS]
+Espaco vazio na galeria~n~~n~Nenhuma foto para exibir
+
+[STWE008]
+Submetralhadora
+
+[GYM1_27]
+30 libras
+
+[TATREM]
+Remover tatuagem
+
+[GF_0066]
+Puxa, parece que ela nao se divertiu muito...
+
+[#12AAB9A1]
+Para selecionar uma parte do corpo, toque nela. Toque em ~m~~widget_store_buy~ para remover. Toque em ~m~~widget_store_back~ para voltar.
+
+[MWUZ05J]
+Beleza.
+
+[J_NUM12]
+12
+
+[MACX_AI]
+Ele simplesmente morreu.
+
+[FES_WEA]
+ARMAS
+
+[CUT35]
+Ative um ponto de reaparecimento antes de jogar com 2 jogadores.
+
+[B_NUM32]
+Red - 32
+
+[#133E81F0]
+Diminuir zoom da arma.
+
+[CAT_DE]
+Agora dirija!
+
+[FREIBOX]
+Freight Box
+
+[GUN6]
+Rifles
+
+[B_NEM_1]
+O senhor nao tem dinheiro suficiente para cobrir outra aposta.
+
+[STRARV]
+Alien Roof Vent
+
+[BOWLSH1]
+Camisa de boliche
+
+[WEATH11]
+Muito ensolarado
+
+[BASKBO1]
+Tenis de cano alto
+
+[RYDX_BG]
+Ah, estou indo embora!
+
+[W_NUM16]
+Red - 16
+
+[CRED314]
+WMYDRUG
+
+[#13B5D51C]
+CTRL ESQ
+
+[LSINL]
+Enseada de Los Santos
+
+[FEC_CF1]
+Configuracao 1
+
+[CRED149]
+Andrew Semple
+
+[MTRU01F]
+Perfeito. Disseram que voce era um idiota.
+
+[CHEAT3]
+Musculos 50%
+
+[SWDEPR]
+~h~Habilidade com Desert Eagle~w~ - Nivel Assassino alcancado. Agora voce pode atirar enquanto se move. O alcance da trava de mira, a precisao, a cadencia de tiro e a velocidade de movimentacao lateral aumentaram.
+
+[#13EFB944]
+Original
+
+[CRED710]
+Entrar como passageiro e atirar pela janela
+
+[FED_SCR]
+Mostrar grupos de ruas dos carros
+
+[FEP_QUI]
+Sair do jogo
+
+[CDS]
+Loja de CDs
+
+[RATNG28]
+Parceiro
+
+[GUN2]
+Escopetas
+
+[CAT_DA]
+Tenho um esconderijo em Fern Ridge.
+
+[KATANA]
+Katana
+
+[TRICAS]
+Os Quatro Dragoes
+
+[MKP01C]
+Escute, Rosie esta numa enrascada
+
+[#145345E9]
+Abrir o menu principal.
+
+[B_NUM36]
+Red - 36
+
+[CUT31]
+Adeus...
+
+[SWE1_BM]
+Entra, parceiro!
+
+[MBARB8D]
+Oi, aqui e a Barbara! Venha aqui para fazermos alguma coisa!
+
+[LOADCOL]
+Carregando...
+
+[TOM]
+Regular Tom
+
+[CHEAT7]
+Gordura 100%
+
+[CRED714]
+Shoot Cars (by Alex59)
+
+[MCES01D]
+Sim, ela esta por ai. Pero mira, eu so liguei para dizer que voce dirige bem e gosta de carros, entao, bem...
+
+[MTRU01B]
+Carl.
+
+[TAMPA]
+Tampa
+
+[W_NUM12]
+Red - 12
+
+[TRAM]
+Tram
+
+[GF_H018]
+Voce maltratou sua namorada. O encontro acabou!
+
+[SLAMVAN]
+Slamvan
+
+[WEATH15]
+Chuva
+
+[CONS_4]
+Mantenha ~m~~widget_crane_down~ pressionado para abaixar a bola do guincho.
+
+[CRED310]
+WBDYG1
+
+[MAR]
+Marina
+
+[GROVE_2]
+Grove para sempre
+
+[CRED449]
+WMOMIB
+
+[STAT255]
+Progresso com Barbara
+
+[FED_SUB]
+Legendas
+
+[ST_SET]
+~a~ definido como ~1~.~1~ Novo valor: ~1~.~1~
+
+[#152961C2]
+Nitro
+
+[FEA_FM2]
+RARE GROOVE
+
+[MZAHN1H]
+Katie, meu amor, voce precisa me dar uma ultima chance!
+
+[CRED210]
+Page 22
+
+[MJIZ01C]
+Bem, meus socios precisam de uma pequena ajuda.
+
+[FEC_DWA]
+BAIXO
+
+[4SPIDER]
+Spider
+
+[SANB2]
+Baia de San Fierro
+
+[RACE09]
+Perigo sobre duas rodas
+
+[CRED614]
+CSOM2
+
+[STAT008]
+Distancia percorrida de helicoptero
+
+[URAARF]
+Alien Rear Bumper
+
+[WATCH4]
+Pro-Laps Black
+
+[J_NUM16]
+16
+
+[FEH_BRI]
+Resumo
+
+[BEITROS]
+Calca bege
+
+[MTOR04K]
+se voce pretende continuar trabalhando pela liberdade do seu irmao.
+
+[FEC_OJS]
+So e permitido um botao do joystick por acao
+
+[#15E903D7]
+Pressione ~m~~widget_gambling_continue~ para jogar Project Kaizo.
+
+[MSWE05H]
+Va dar uma olhada.
+
+[#15F4B3AD]
+Use o direcional esquerdo para selecionar um nivel. Pressione ~m~~widget_store_accept~ para continuar. Pressione ~m~~widget_store_cancel~ para sair.
+
+[GF_0062]
+Ela esta desesperada por satisfacao!
+
+[#15FAAEDB]
+-
+
+[ANR_17]
+~s~Voce mandou muito bem. Passe para a etapa 2.
+
+[#16085117]
+Entrar/sair do veiculo
+
+[B_WEEL5]
+Aposta paga $20.
+
+[SHOP6]
+Didier Sachs
+
+[FEST_GC]
+Total de carros da gangue destruidos:
+
+[#16189D5F]
+S
+
+[SHRK_2A]
+Ola, Carl Johnson.
+
+[FED_MIP]
+MAPEAMENTO MIP
+
+[#16656C26]
+Sensibilidade analogica
+
+[CRASH_3]
+Importacoes Cinzentas
+
+[BOXBLK]
+Cueca boxer preta
+
+[LRDW1]
+Classic
+
+[#166DBC18]
+Pressione ~m~~widget_school_exit~ para acessar as Opcoes.
+
+[NECKSNT]
+Corrente Saints
+
+[AMMUN1]
+Ammu-Nation
+
+[MTOR01F]
+Quem diabos e esse?
+
+[SFDWT]
+Centro
+
+[MWUZ00C]
+Ei, se voce tiver um tempo, gostaria que viesse aqui para conversarmos sobre uma coisa.
+
+[CALT]
+Calton Heights
+
+[STREAK]
+Brown Streak
+
+[SUITTR2]
+Calca azul
+
+[NOTEAT]
+Voce esta comecando a sentir fome e perdendo energia. Precisa encontrar algo para comer.
+
+[STAT055]
+Orcamento para modificacoes de carros
+
+[MZER01C]
+Zero? Nao, cara, que bom falar com voce. E ai?
+
+[CRED010]
+Restaurantes de fast-food
+
+[LAHS2B]
+Casa
+
+[#16CDE080]
+Pressione ~m~~widget_minigame_start~ para jogar Blackjack. Aposta maxima: $10.000
+
+[BJ_HIDE]
+???
+
+[CRED414]
+DNFOLC1
+
+[CASINO1]
+Ketchup Fender
+
+[STAT208]
+Maior numero de viaturas policiais destruidas em uma onda de ataques
+
+[CHONG3]
+Chonglers vermelhos
+
+[SHORT2]
+Bermuda verde-oliva
+
+[URACRF]
+X-Flow Rear Bumper
+
+[W_REG_2]
+A casa nao reconhece voce nesta mesa, senhor.
+
+[CRED514]
+SHFYPRO
+
+[CESAR_1]
+Altas apostas, lowrider
+
+[SHELSUT]
+Blusa casual
+
+[LG_30]
+Corrida
+
+[LOC3_JB]
+Sim, sim, sim, sim, gostaria de agradecer aos meus fas, a minha mae e ao meu traficante.
+
+[STAT155]
+Assassinatos
+
+[WZI2_A3]
+Seu folego diminuira enquanto estiver debaixo d'agua. Quando chegar a zero, sua vida comecara a diminuir.
+
+[BANDA10]
+Pano preto - costas
+
+[CAP17]
+Boina vermelha
+
+[CRED110]
+Armas aleatorias
+
+[ST_PR18]
+Marechal do Ar
+
+[PS_1]
+'ESCOLA DE PILOTAGEM'
+
+[FES_LOC]
+Falha ao carregar! O jogo salvo nao e compativel com esta versao de Grand Theft Auto: San Andreas.~n~~n~O jogo sera reiniciado.
+
+[HOSP1]
+Hospital 1
+
+[WHET]
+Whetstone
+
+[MERIT]
+Merit
+
+[MSWE10E]
+Desde que voce foi embora, muita coisa mudou por aqui.
+
+[KICK1_9]
+PONTUACAO
+
+[CRED245]
+Maccer
+
+[TX_FULL]
+~r~Voce precisa de um carro vazio para iniciar as missoes de taxi.
+
+[CASINO9]
+Freefall
+
+[STAT200]
+Numero de refeicoes consumidas
+
+[WUZI_1]
+Mountain Cloud Boys
+
+[#1848D98C]
+Resolution
+
+[CRED018]
+Parcialmente
+
+[MOTEL1]
+Jefferson Motel
+
+[BBJERY1]
+Baseball T
+
+[LOCX_AB]
+Espere, espere pelo seu parceiro!
+
+[#188FB7A8]
+Pressione ~m~~widget_camera~ para mudar a visao. Pressione ~m~~widget_minigame_cancel~ para sair da danca particular.
+
+[MCAT05D]
+Nao estou interessado nesses joguinhos idiotas!
+
+[QUINST]
+Manobra insana quadrupla
+
+[RACE3]
+~s~2
+
+[STR_02]
+Toque em ~m~~widget_camera~ para mudar a visao. Toque em ~m~~widget_minigame_cancel~ para sair da danca particular.
+
+[HASH]
+Hashbury
