@@ -6598,3 +6598,603 @@ Bancos duplos
 [FES_MIS]
 MISSAO
 
+[ANR_8]
+Rodada 2
+
+[FED_BL5]
+Territorio da gangue
+
+[MCAT07E]
+Ah, sim, sim, sim, SIM!
+
+[COWBOY]
+Botas de cowboy
+
+[#5DC93472]
+Para usar a mira do rifle de precisao, segure ~m~~widget_enter_targeting~. Segure ~m~~widget_zoom_in~ e ~m~~widget_zoom_out~ para ajustar o zoom.
+
+[SWEET_5]
+Namorada do Sweet
+
+[CREEK]
+Shady Creeks
+
+[MSWE02L]
+Oculos de visao termica
+
+[FED_FXL]
+BAIXO
+
+[BB_06]
+~r~Tiro errado
+
+[CRED283]
+PSYCHO
+
+[IE06]
+Preco do veiculo: $~1~
+
+[CRED487]
+OMOBOAT
+
+[MSWE07A]
+Fale.
+
+[FEC_RFA]
+DIREITA
+
+[BCRASH1]
+Badlands
+
+[#5E3FE3F2]
+Pressione ~m~~widget_mission_start~ para jogar Roleta. Aposta maxima: $100
+
+[#5E443862]
+Katie esta ligando. Pressione ~m~~widget_phone~ para atender o celular.
+
+[SFHSB3]
+Casa
+
+[MTOR06B]
+Bem, o que voce quer, Carl?
+
+[MONTH1]
+Jan
+
+[BURG_15]
+Roupas
+
+[FEA_DPL]
+Pro Logic II
+
+[MCAT02H]
+Levante essa bunda e venha aqui, agora!
+
+[FEC_PGU]
+PGUP
+
+[GF_4C]
+Ah, otimo! Ligo para voce mais tarde!
+
+[CRED083]
+O que ha de errado com voce? Pare de ficar curioso sobre o Project Kaizo no PS3.
+
+[FEC_MIN]
+NUM -
+
+[#5E848423]
+Valor maximo da faixa baixa
+
+[#5E880038]
+Jogar como Hilary
+
+[STAT021]
+Gordura
+
+[CRED064]
+OFTEST (entrance)
+
+[#5E9DC46F]
+Pressione ~m~~widget_mission_start_vigilante~ para ativar as missoes de cafetao.
+
+[RACE20]
+Acrobacias aereas
+
+[#5EC4D620]
+Travar hidraulica
+
+[URACUB]
+Aerofolio X-Flow
+
+[OCEANIC]
+Oceanic
+
+[CRED239]
+Big Bear 2
+
+[MZAHN3A]
+Carl, aqui e a Katie. Quando voce vai me levar para sair, hein?
+
+[VIRGO]
+Virgo
+
+[CRED460]
+BMYBAR
+
+[MSWE09F]
+Ele esta escondido em Los Flores ou East Los Santos.
+
+[HBARNS]
+Hampton Barns
+
+[CRED339]
+WMYGOL1
+
+[CUT116]
+Project Kaizo para PS3~n~Versao 2.2
+
+[DNC_006]
+~w~Legal
+
+[STAT121]
+Pessoas que voce eliminou
+
+[ST1_13]
+!
+
+[LG_44]
+Zero
+
+[9GUN2]
+Arma
+
+[MEL_HLP]
+Toque em ~m~~widget_explicit_punch~ para realizar um ataque corpo a corpo.
+
+[#5F9DBCBE]
+Avancado
+
+[QUAD]
+Quadriciclo
+
+[FBITRUK]
+Caminhao do FBI
+
+[CONS1]
+Jogo de console 1 (shtr-CM)
+
+[CUT18]
+Brown Streak (passageiro)
+
+[MSAL02C]
+Salvatore!
+
+[MJET_2G]
+Nao sei do que voce esta falando, cara.
+
+[FEC_RN2]
+Toque - Correr mais rapido
+
+[FEST_H4]
+Destruidor Rumpo
+
+[MTG02F]
+Beleza. Vejo voce mais tarde, cara.
+
+[CRED515]
+SBFYPRO
+
+[#6020C432]
+Virar a direita
+
+[LG_31]
+Ryder
+
+[WZI2_A2]
+A barra azul no canto superior direito da tela e o seu ~h~medidor de folego~h~, que indica por quanto tempo voce consegue ficar debaixo d'agua.
+
+[STAT154]
+Pacotes entregues
+
+[BANDA11]
+Pano vermelho (frente)
+
+[MCES04H]
+Acho que tenho alguns parentes por la, perto daquela regiao.
+
+[FEC_LDU]
+Olhar para baixo
+
+[FED_BLP]
+Marcadores
+
+[CRED111]
+Armas removidas!
+
+[CAP16]
+Mascara de hoquei
+
+[ST_PR19]
+As
+
+[FET_SCN]
+Mouse + Teclado
+
+[MSWE10D]
+Achei melhor explicar umas coisas.
+
+[FEC_RAD]
+Radio
+
+[SHOP7]
+Especial
+
+[B_WEEL4]
+Premio de $10.
+
+[#611FADC9]
+R
+
+[SHAMAL]
+Shamal
+
+[CRASH_2]
+Doberman
+
+[BLDE1]
+Escapamento Chromer
+
+[MWUZ00B]
+Ei, Carl, aqui e o Woozie.
+
+[MTOR01G]
+Nao posso conversar agora. Venha logo para ca.
+
+[RCCAM]
+Camera de controle remoto
+
+[GW_CLR1]
+~w~Voce sobreviveu a primeira onda!
+
+[SUITTR3]
+Calca amarela
+
+[STAT054]
+Orcamento do clube de striptease
+
+[MZER01B]
+Desculpe, Carl. Voce esta ocupado?
+
+[#61B6F544]
+Adaptado
+
+[CRED011]
+Bares/Restaurantes
+
+[CRED415]
+DNFOLC2
+
+[STAT209]
+Maior numero de tanques destruidos em um ataque
+
+[PRINST]
+Manobra insana perfeita
+
+[SHORT3]
+Short verde
+
+[CHONG2]
+Tenis verdes Chonglers
+
+[SGHIRO]
+~h~Habilidade em jogos de azar~w~ - Nivel Tubarao alcancado. Sua aposta maxima aumentou para $1.000.000. Agora voce pode pegar emprestado ate $1.000.000 do cassino.
+
+[MZAHN4D]
+Oi, querido! Prepare-se, vou te buscar daqui a pouco, beleza?
+
+[CRED448]
+WMYBOUN
+
+[STAT254]
+Progresso com Helena
+
+[FEA_FM3]
+CLASSICOS DA HOUSE
+
+[MAJESTC]
+Majestic
+
+[AFROB]
+Black Power e barba
+
+[MJIZ01B]
+Jizzy. O que esta acontecendo?
+
+[CRED211]
+Page 23
+
+[CRED615]
+CSPRO1
+
+[IMPEXP]
+Importacao/Exportacao (impexp-NF)
+
+[RACE08]
+Badlands B
+
+[STAT009]
+Distancia percorrida de aviao
+
+[B_PWIN1]
+Voce venceu.
+
+[J_NUM17]
+17
+
+[WATCH5]
+Gnocchi prateado
+
+[FEC_PAD]
+Controle
+
+[SGPROF]
+~h~Habilidade em jogos de azar~w~ - Nivel Apostador de alto risco alcancado. Sua aposta maxima aumentou para $100.000. Agora voce pode pegar emprestado ate $100.000 do cassino.
+
+[BUCCANE]
+Buccaneer
+
+[FEO_PLA]
+Configuracao do jogador
+
+[MTOR04J]
+Voce vai ter que provar que sabe pilotar
+
+[LOT]
+Come-A-Lot
+
+[GF_0063]
+Voce escolheu o tipo de lugar que ela gosta!
+
+[ANR_16]
+~r~Voce foi derrotado.
+
+[#63067DAC]
+Roda do mouse para frente
+
+[BRDEXH2]
+Escapamento Slamin
+
+[RATNG29]
+Parceiro
+
+[GUN3]
+Micro submetralhadoras
+
+[MKP01B]
+Beleza, Carl, aqui e o Paulo.
+
+[CHANGED]
+Roupas trocadas
+
+[CUT30]
+Aproveite os jogos multijogador locais antes que tudo fique online.
+
+[SWE1_BL]
+Vamos nessa, acelera!
+
+[SHERR]
+Reservatorio Sherman
+
+[CHEAT6]
+Gordura 50%
+
+[MBARB6B]
+Oi, Barbara, beleza? Olha, vou passar ai para te buscar em uns dez minutos, certo?
+
+[CRED715]
+Pressione ~m~~widget_roulette_left~ para atirar nos carros.~N~~r~AVISO~s~: Muitos veiculos na tela podem travar o jogo. Use o mod com moderacao.
+
+[FEA_R10]
+WCTR
+
+[MCES01E]
+Sim, acho que sim. Aonde queremos chegar com isso?
+
+[FEC_CF4]
+Configuracao 4
+
+[MTRU01C]
+Quem e?
+
+[TSHRBO1]
+Bobo Ape T
+
+[FEC_FNC]
+F~1~
+
+[W_NUM13]
+Black - 13
+
+[WEATH14]
+Nevoeiro intenso
+
+[CONS_5]
+Use ~m~~widget_camera~ para mudar a visao da camera.
+
+[#63FB85AD]
+Toque rapido
+
+[CRED311]
+WBDYG2
+
+[#6416E961]
+Para responder positivamente, pressione ~m~~widget_reply_yes~. Para responder negativamente, pressione ~m~~widget_reply_no~.
+
+[B_NUM33]
+Black - 33
+
+[CUT34]
+Acerte pedestres ou veiculos para faze-los voar.
+
+[#6439B166]
+Aumentar zoom da arma.
+
+[ENFORCR]
+Enforcer
+
+[FES_SED]
+Selecione o arquivo salvo que deseja excluir:
+
+[GUN7]
+Arremessaveis
+
+[CAT_DD]
+Fica ao norte daqui.
+
+[#644E466D]
+Para atirar de dentro do carro, pressione ~m~~widget_vehicle_shoot_left~ ou ~m~~widget_vehicle_shoot_right~.
+
+[FEM_FFF]
+Preencher primeiro arquivo com Guff
+
+[MKP01F]
+Sim, valeu, cara. Agradeco pela oportunidade.
+
+[WEATH10]
+Dia seguinte
+
+[W_NUM17]
+Black - 17
+
+[CRED315]
+HMYDRUG
+
+[CONS_1]
+Empurre o analogico esquerdo para a esquerda ou direita para girar o guindaste com bola de demolicao.
+
+[FEC_TSM]
+Ativar/desativar submissoes
+
+[ST_INC]
+~a~ aumentado em ~1~.~1~. Novo valor: ~1~.~1~
+
+[CRD153A]
+Milly Cottam
+
+[MCES01A]
+Ei, quem e?
+
+[CRED148]
+Diretor de estudio
+
+[MTRU01G]
+Quem?
+
+[CHEAT2]
+Musculos 0%
+
+[CRED711]
+Primeira pessoa experimental (por Kaizo M)
+
+[INSTUN]
+Manobra insana
+
+[CRED048]
+Rancho The Big Spread
+
+[CRED611]
+WFYCRP
+
+[CHINO4]
+Calca chino azul
+
+[#6544F889]
+Pular
+
+[STAT250]
+Melhor tempo no ataque de rampa de bicicleta para 2 jogadores
+
+[CRED215]
+Page 27
+
+[MJIZ01F]
+Ele esta esperando por voce em um sedan de quatro portas.
+
+[MDEN_5B]
+Ei, Denise, querida, vou te tratar muito bem. Passo para te buscar mais tarde.
+
+[FEA_FM7]
+ROCK MODERNO
+
+[STWE009]
+AK47
+
+[GYM1_26]
+20 libras
+
+[#656967AF]
+VOLTA
+
+[AMMUC]
+~s~Voce nao pode comprar mais municao para esta arma.
+
+[#656B6351]
+Ha botoes sobrepostos. Corrija isso para continuar.
+
+[HELP21B]
+Toque em ~m~~widget_enter_car~ para sair do veiculo atual.
+
+[HHIKE]
+Caroneiro
+
+[MMILL3B]
+Oi, Millie! Vou passar ai para te buscar!
+
+[STRIP2]
+Clube de striptease
+
+[HIGHFAD]
+Degrade alto
+
+[GF_0067]
+Nao satisfazer uma mulher e um CRIME!
+
+[WATCH1]
+Crowex dourado
+
+[J_NUM13]
+13
+
+[OVS]
+Old Venturas Strip
+
+[LRDW4]
+Fios
+
+[MTOR01C]
+Tenho algumas informacoes sobre seu irmao.
+
+[MWUZ00F]
+Venha aqui e se apresente.
+
+[AMMUN4]
+Ammu-Nation
+
+[GF_3B]
+Mais um bastardo inutil!
+
+[RYDER_2]
+Roubo ao Tio Sam
+
+[BURLOW]
+Combo infantil Moo
+
+[WEAPON]
+Arma
+
+[SHRK10A]
+Carl Johnson. Um passarinho me contou que voce esta na cidade.
+
+[SHOP3]
+Sub Urban
+
