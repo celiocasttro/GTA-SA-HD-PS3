@@ -1,600 +1,600 @@
-[SVGNMT2]
-Quarto de motel
+[ANR_8]
+Rodada 2
 
-[CAP32]
-Bone verde (tras)
+[FED_BL5]
+Territorio da gangue
 
-[FEC_LBH]
-Olhar para tras do veiculo
+[MCAT07E]
+Ah, sim, sim, sim, SIM!
 
-[SAVFF2]
-Para-choque Slamin
+[COWBOY]
+Botas de cowboy
 
-[STAT170]
-Vezes que se afogou
+[#5DC93472]
+Para usar a mira do rifle de precisao, segure ~m~~widget_enter_targeting~. Segure ~m~~widget_zoom_in~ e ~m~~widget_zoom_out~ para ajustar o zoom.
 
-[CRD308L]
-Classic Hip Hop DJ - Chuck D
+[SWEET_5]
+Namorada do Sweet
 
-[CRED531]
-WMYCH
+[CREEK]
+Shady Creeks
 
-[SLABD2]
-Capo Slamin
+[MSWE02L]
+Oculos de visao termica
 
-[CUT147]
-Reboque C
+[FED_FXL]
+BAIXO
 
-[#5558DA2C]
-Verifique sua conexao de rede.~N~ Deseja retomar o download?
+[BB_06]
+~r~Tiro errado
 
-[CRED368]
-VWFYST
+[CRED283]
+PSYCHO
 
-[FEC_ATT]
-Atacar
+[IE06]
+Preco do veiculo: $~1~
 
-[CARM18]
-Hidraulica
+[CRED487]
+OMOBOAT
 
-[HELP34]
-Voce precisa de uma submetralhadora para atirar de dentro do carro.
+[MSWE07A]
+Fale.
 
-[VP16]
-DINHEIRO $~1~
+[FEC_RFA]
+DIREITA
 
-[X7_11B]
-24-7
+[BCRASH1]
+Badlands
 
-[RATNG50]
-General quatro estrelas
+[#5E3FE3F2]
+Pressione ~m~~widget_mission_start~ para jogar Roleta. Aposta maxima: $100
 
-[CUT49]
-losmisteriosdelgtasa
+[#5E443862]
+Katie esta ligando. Pressione ~m~~widget_phone~ para atender o celular.
 
-[STAT197]
-Total de derrotas no jogo de sinuca
+[SFHSB3]
+Casa
 
-[BOWLER3]
-Chapeu azul
+[MTOR06B]
+Bem, o que voce quer, Carl?
 
-[B_NUM13]
-Black - 13
+[MONTH1]
+Jan
 
-[FEM_LOD]
-DISTANCIA DE DESENHO
-
-[CUT14]
-Retire o segundo jogador para poder salvar o jogo.
-
-[#560FD3E4]
-Buzinar.
-
-[SNKBGAN]
-Tenis verde
-
-[RCGOBLI]
-RC Goblin
-
-[#566920F0]
-Avaliar GTA San Andreas
-
-[JTW]
-Julius Thruway West
-
-[MJET_2K]
-Valeu, Jethro. Vou pensar no assunto e depois falo com voce.
-
-[NO_PAK]
-Falha ao carregar!~n~~n~ O pacote de missoes atual nao esta disponivel. Verifique se ele foi instalado corretamente.~n~~n~ Pressione ENTER para iniciar um novo jogo padrao.
-
-[CAT_HC]
-Tenho um dinheiro para... bem,
-
-[DAY_3]
-TER
-
-[CRED335]
-OMYST
-
-[LG_48]
-Caminhoneiro
-
-[ST_GNG2]
-Los Santos Vagos
-
-[COUR1]
-Entregador
-
-[#56F9364E]
-Armas
-
-[WHEELO]
-Roleta da fortuna
-
-[FAR_2]
-T-Bone Mendez
-
-[CRED068]
-STUDRAN (entrance)
-
-[ROUYOUR]
-Aposta total
-
-[#5753258A]
-Pressione ~m~~widget_skip_cutscene~ para avancar ate o fim do voo.
-
-[CRED235]
-Ryder 2
-
-[DESERT7]
-Paraquedas
-
-[SPRJCT]
-Jaqueta esportiva
-
-[#5775F7CF]
-Olhar para a esquerda
-
-[STAT270]
-Melhor colocacao em Into the Country
-
-[HOTRINA]
-Hotring Racer
-
-[STAT297]
-Melhor tempo em Barnstorming
-
-[MEAL]
-Refeicao
-
-[W_PWIN1]
-Voce venceu.
-
-[ANR_32]
-Desafio AK47 concluido
-
-[MMILL1B]
-Receio que nao, Carl. Nao quero mais ver voce.
-
-[GF_0047]
-Ela roubou seu carro! Voces dois tem tanta coisa em comum...
-
-[MCAT02D]
-Vou ficar tranquilo quando voce chegar!
-
-[MTOR06N]
-Acho que nao nasci para ser piloto, so isso.
-
-[LG_40]
-Tríades
-
-[#5822BE7C]
-Carros pretos
-
-[STAT125]
-Custo dos danos a propriedade
-
-[FEC_LCT]
-LCTRL
-
-[DNC_002]
-~y~PERFEITO
-
-[CUT112]
-Viatura policial (LS)
-
-[FE_MLG]
-Legenda do mapa
-
-[FEL_CHE]
-Alterar o idioma redefinira os controles para a configuracao padrao e sua configuracao atual sera perdida. Tem certeza de que deseja mudar o idioma?
-
-[#5890BB74]
-DELETE
-
-[FEST_H0]
-Maior numero de pontos de controle
-
-[MSAL02G]
-Foi bom conversar com voce,
-
-[FES_SGL]
-Deseja salvar esta fotografia?
-
-[FE_HLPX]
-~X~ Sim
-
-[MJET_2C]
-E ai, cara, a garagem esta ficando muito boa.
-
-[CESX_AC]
-Todos a bordo!
-
-[#58BE1141]
-Use os botoes direcionais ou o analógico esquerdo para selecionar uma parte do corpo. Pressione ~m~~widget_store_accept~ para continuar. Pressione ~m~~widget_store_cancel~ para sair.
-
-[PQUINS]
-Manobra quadrupla insana perfeita
-
-[#58EA7096]
-Truques
-
-[HEIST_2]
-Represa e explosao
-
-[DILLI]
-Dillimore
-
-[CRED087]
-Press ~m~~widget_store_accept~ to speed up, ~m~~widget_remove_bet~ to slow down, ~m~~widget_brake~ or ~m~~widget_place_bet~ to use powers and the ~h~left analog joystick~w~ to steer.
-
-[FEC_LUD]
-Olhar para cima
-
-[#5929FC7B]
-Denise esta ligando. Pressione ~m~~widget_phone~ para atender o celular.
-
-[FEN_NGS]
-Selecione o novo jogo que deseja iniciar:
-
-[MONTH5]
-Mai
-
-[BURG_11]
-Desligado
-
-[GENWH3]
-Ahab
-
-[MWUZ07C]
-Volte ao Four Dragons para podermos continuar com isso!
-
-[MTOR06F]
-The one difference between those that tried and died
-
-[MEAD]
-Verdant Meadows
-
-[SHRK_5A]
-Carl! Espero que voce nao esteja gastando muito dinheiro, principalmente porque me deve ha tanto tempo.
-
-[RCPLAY]
-Loja de aeromodelos do Zero
-
-[QUAR_1]
-Os controles de movimento giram o guindaste. Mantenha ~m~~widget_crane_up~ pressionado para levantar o guincho. Mantenha ~m~~widget_crane_down~ pressionado para abaixa-lo. Toque em ~m~~widget_drop_crane~ para soltar os objetos.
-
-[MSWE07E]
-Ja falei que estou!
-
-[MMILL1J]
-Como uma grande merda redonda.
-
-[CRED483]
-WFYBURG
-
-[SKIMMER]
-Skimmer
-
-[#598C7647]
-Pressione ~m~~widget_minigame_start~ para jogar Blackjack. Aposta maxima: $100.000
-
-[MSWE09B]
-E ai, beleza? Encontrou o Smoke?
-
-[CRED464]
-BMYTATT
-
-[STAT278]
-Melhor colocacao em Bandito County
-
-[FEA_PR1]
-RADIO
-
-[RACE24]
-Inferno de helicoptero
-
-[STAT025]
-Atracao sexual
-
-[#59E5C421]
-Caos
-
-[#59F00076]
-Pressione ~m~~widget_mission_start_vigilante~ para ativar as missoes do trem de carga.
-
-[CRED060]
-Studio hall
-
-[FEC_CLK]
-CAPSLOCK
-
-[#5A091C1E]
-7
-
-[PAYAS]
-Las Payasadas
-
-[STAT078]
-Habilidade com M4
-
-[SWSG_R]
-~h~Habilidade com escopeta~w~ - Melhorada. Continue praticando para alcancar o nivel Assassino.
-
-[TAG_ALL]
-Todas as pichações foram feitas!
-
-[CRED439]
-WMYPIZZ
-
-[PROP_2]
-Voce nao pode comprar propriedades durante uma missao.
-
-[STAT225]
-Capacidade pulmonar
-
-[DENIM1]
-Calca jeans verde
-
-[#5A6F9AC1]
-Mover para frente
-
-[CRED260]
-Forelli
-
-[BB_02]
-Mantenha ~m~~widget_basketball_shoot~ pressionado para arremessar. Solte no ponto mais alto do salto para obter a melhor precisao.
-
-[FED_RDR]
-MODO DO RADAR
-
-[FEC_OMS]
-Apenas uma tecla do mouse permitida
-
-[CRED287]
-DSHER
-
-[MSWE02H]
-Tinta spray
-
-[FED_FXH]
-ALTO
-
-[SWEET_1]
-Dominando o territorio
-
-[GF_0012]
-Amador! REGRA N° 1 - NUNCA abandone uma garota no meio do encontro!
-
-[MCAT07A]
-Ei, beleza?
-
-[FED_BL1]
-Localizacoes
-
-[POLMAV]
-Police Maverick
-
-[MCES08C]
-Right. But they're using bikes, CJ, and they go cross country!
-
-[HERMES]
-Hermes
-
-[#5B107534]
-Use the directional buttons or the left stick to select a meal. Press ~m~~widget_store_buy~ to buy. Press ~m~~widget_store_cancel~ to quit.
-
-[CUT41]
-BCESA4W
-
-[BRDRBM1]
-Chromer Bumper
-
-[REDE]
-Redsands East
-
-[TATTO3]
-Estudio de tatuagem
-
-[CRED387]
-FAM1
-
-[MSWE12H]
-Nao, ela esta cuidando de mim!
-
-[TRAINS]
-Toque em ~m~~widget_train_next_station~ para pular para a proxima estacao.
-
-[CRED539]
-VWFYWA2
-
-[CRD308D]
-Millie Perkins - Orfeh
-
-[CARM10]
-Teto
-
-[STAT325]
-Criminosos eliminados
-
-[VO_AB]
-O pior lugar do mundo.
-
-[#5BAAFC07]
-3
-
-[SBOMUS4]
-~h~Musculatura~w~ - Melhorada. Voce esta musculoso.
-
-[GA_6]
-Estacione, arme a bomba pressionando ~m~~widget_vehicle_bomb~ e caia fora!
-
-[CRED360]
-WMOTR1
-
-[MSMK01B]
-Ei, Smoke.
-
-[#5BCE1578]
-SHIFT
-
-[FEH_MPH]
-BOTAO ESQ/CURSORS - ROLAR~n~PGUP/PGDN/RODA DO MOUSE - ZOOM~n~Z - VISAO GERAL, L - LEGENDA~n~BOTAO DIR/T - ALVO, ESPACO - MENU DE MARCADORES~n~ESC - VOLTAR
-
-[B_LEND2]
-Missoes
-
-[#5BD14872]
-Sair do Social Club
-
-[#5BD8FD09]
-SETA PARA A ESQUERDA
-
-[MBARB1C]
-Ganhar $100000
-
-[DINER1]
-Restaurante
-
-[SSKCYC3]
-~h~Habilidade com bicicleta~w~ - Melhorada. Voce consegue saltar mais alto e empinar por mais tempo sem cair.
-
-[FEC_PTL]
-Usar travamento de alvo com troca de arma para a esquerda.
-
-[STAT178]
-Numero de eliminacoes no Bloodring
-
-[MCES06D]
-Toda quarta-feira e sabado, um entregador leva a coca de volta para o Big Smoke.
-
-[BMBLE]
-Escapamento grande
-
-[CLOTHGP]
-Ziper
-
-[MSWE12L]
-Nao vai mesmo, nigga.
-
-[CRED383]
-WMYST
-
-[WRECKED]
-~r~O veiculo esta destruido!
-
-[B_BET_2]
-Facam suas apostas, senhoras e senhores.
-
-[PU_2PLN]
-Pressione qualquer botao em um segundo controle sem fio para ativar o modo de dois jogadores.
-
-[CUT45]
-Jogue com suas proprias skins! Use o IMG Manager 2.0 para adiciona-las ao gta3.img. Respeite o campo de nome e os modelos/texturas do XBOX.
-
-[#5C7F1737]
-Controle alternativo de avioes e helicopteros para inclinar ou virar a esquerda.
-
-[CRED139]
-Stephen Anderson
-
-[LG_19]
-Hospital
-
-[MSMK01F]
-A academia, meu amigo. Voce esta se descuidando.
-
-[MBARB1G]
-Perder $100000
-
-[GW_YRS]
-~w~Este territorio e seu!
-
-[VO_AF]
-Grove Street - Lar.
-
-[#5CC7381E]
-7
-
-[CARM14]
-Para-choques traseiros
-
-[STAT321]
-Pacotes escondidos encontrados
-
-[GA_2]
-Motor novo e pintura: $100~n~Os policiais nao vao reconhecer voce!
-
-[CRED364]
-VHMYELV
-
-[SBOMUS0]
-~h~Musculatura~w~ - Melhorada. Seu corpo esta definido. Continue assim e seus ataques causarao mais dano.
-
-[CAT_MB]
-Volte a me ver quando achar que entendeu.
-
-[FET_RSO]
-CONFIGURACAO ORIGINAL RESTAURADA
-
-[GA_20]
-~r~Temos mais desses do que conseguimos vender~n~Foi mal, cara, negocio cancelado.
-
-[#5D00504D]
-Clique no mapa para visualizar
-
-[SMOX_BC]
-Ei, nao corro muito bem. Espera ai, cara!
-
-[STAT221]
-Melhor colocacao na pista de terra
-
-[CRED264]
-Barbara Hot Coffee 1
-
-[PAGE_00]
-.
-
-[CURWSKL]
-Habilidade com armas
-
-[#5D34568B]
-Pressione ~m~~widget_vc_shoot~ para atirar.
-
-[CLOTCHO]
+[BURG_15]
 Roupas
 
-[URAAUB]
-Alien Spoiler
+[FEA_DPL]
+Pro Logic II
 
-[CLULOW]
-Combo pequeno do Cluckin' Bell
+[MCAT02H]
+Levante essa bunda e venha aqui, agora!
 
-[CRED039]
-Casas
+[FEC_PGU]
+PGUP
 
-[#5D639645]
-Sair
+[GF_4C]
+Ah, otimo! Ligo para voce mais tarde!
 
-[#5D64D807]
-3
+[CRED083]
+O que ha de errado com voce? Pare de ficar curioso sobre o Project Kaizo no PS3.
 
-[JEWEL1]
-De Koch
+[FEC_MIN]
+NUM -
 
-[#5D7B5059]
-Pressione ~m~~widget_minigame_start~ para usar a maquina caça-niquel: $20.
+[#5E848423]
+Valor maximo da faixa baixa
 
-[FET_SG]
-Salvar jogo
+[#5E880038]
+Jogar como Hilary
 
-[MWUZ02J]
-Vamos nos encontrar no aeroporto. Ate logo.
+[STAT021]
+Gordura
 
-[BLDSD]
-Bancos duplos
+[CRED064]
+OFTEST (entrance)
 
-[FES_MIS]
-MISSAO
+[#5E9DC46F]
+Pressione ~m~~widget_mission_start_vigilante~ para ativar as missoes de cafetao.
+
+[RACE20]
+Acrobacias aereas
+
+[#5EC4D620]
+Travar hidraulica
+
+[URACUB]
+Aerofolio X-Flow
+
+[OCEANIC]
+Oceanic
+
+[CRED239]
+Big Bear 2
+
+[MZAHN3A]
+Carl, aqui e a Katie. Quando voce vai me levar para sair, hein?
+
+[VIRGO]
+Virgo
+
+[CRED460]
+BMYBAR
+
+[MSWE09F]
+Ele esta escondido em Los Flores ou East Los Santos.
+
+[HBARNS]
+Hampton Barns
+
+[CRED339]
+WMYGOL1
+
+[CUT116]
+Project Kaizo para PS3~n~Versao 2.2
+
+[DNC_006]
+~w~Legal
+
+[STAT121]
+Pessoas que voce eliminou
+
+[ST1_13]
+!
+
+[LG_44]
+Zero
+
+[9GUN2]
+Arma
+
+[MEL_HLP]
+Toque em ~m~~widget_explicit_punch~ para realizar um ataque corpo a corpo.
+
+[#5F9DBCBE]
+Avancado
+
+[QUAD]
+Quadriciclo
+
+[FBITRUK]
+Caminhao do FBI
+
+[CONS1]
+Jogo de console 1 (shtr-CM)
+
+[CUT18]
+Brown Streak (passageiro)
+
+[MSAL02C]
+Salvatore!
+
+[MJET_2G]
+Nao sei do que voce esta falando, cara.
+
+[FEC_RN2]
+Toque - Correr mais rapido
+
+[FEST_H4]
+Destruidor Rumpo
+
+[MTG02F]
+Beleza. Vejo voce mais tarde, cara.
+
+[CRED515]
+SBFYPRO
+
+[#6020C432]
+Virar a direita
+
+[LG_31]
+Ryder
+
+[WZI2_A2]
+A barra azul no canto superior direito da tela e o seu ~h~medidor de folego~h~, que indica por quanto tempo voce consegue ficar debaixo d'agua.
+
+[STAT154]
+Pacotes entregues
+
+[BANDA11]
+Pano vermelho (frente)
+
+[MCES04H]
+Acho que tenho alguns parentes por la, perto daquela regiao.
+
+[FEC_LDU]
+Olhar para baixo
+
+[FED_BLP]
+Marcadores
+
+[CRED111]
+Armas removidas!
+
+[CAP16]
+Mascara de hoquei
+
+[ST_PR19]
+As
+
+[FET_SCN]
+Mouse + Teclado
+
+[MSWE10D]
+Achei melhor explicar umas coisas.
+
+[FEC_RAD]
+Radio
+
+[SHOP7]
+Especial
+
+[B_WEEL4]
+Premio de $10.
+
+[#611FADC9]
+R
+
+[SHAMAL]
+Shamal
+
+[CRASH_2]
+Doberman
+
+[BLDE1]
+Escapamento Chromer
+
+[MWUZ00B]
+Ei, Carl, aqui e o Woozie.
+
+[MTOR01G]
+Nao posso conversar agora. Venha logo para ca.
+
+[RCCAM]
+Camera de controle remoto
+
+[GW_CLR1]
+~w~Voce sobreviveu a primeira onda!
+
+[SUITTR3]
+Calca amarela
+
+[STAT054]
+Orcamento do clube de striptease
+
+[MZER01B]
+Desculpe, Carl. Voce esta ocupado?
+
+[#61B6F544]
+Adaptado
+
+[CRED011]
+Bares/Restaurantes
+
+[CRED415]
+DNFOLC2
+
+[STAT209]
+Maior numero de tanques destruidos em um ataque
+
+[PRINST]
+Manobra insana perfeita
+
+[SHORT3]
+Short verde
+
+[CHONG2]
+Tenis verdes Chonglers
+
+[SGHIRO]
+~h~Habilidade em jogos de azar~w~ - Nivel Tubarao alcancado. Sua aposta maxima aumentou para $1.000.000. Agora voce pode pegar emprestado ate $1.000.000 do cassino.
+
+[MZAHN4D]
+Oi, querido! Prepare-se, vou te buscar daqui a pouco, beleza?
+
+[CRED448]
+WMYBOUN
+
+[STAT254]
+Progresso com Helena
+
+[FEA_FM3]
+CLASSICOS DA HOUSE
+
+[MAJESTC]
+Majestic
+
+[AFROB]
+Black Power e barba
+
+[MJIZ01B]
+Jizzy. O que esta acontecendo?
+
+[CRED211]
+Page 23
+
+[CRED615]
+CSPRO1
+
+[IMPEXP]
+Importacao/Exportacao (impexp-NF)
+
+[RACE08]
+Badlands B
+
+[STAT009]
+Distancia percorrida de aviao
+
+[B_PWIN1]
+Voce venceu.
+
+[J_NUM17]
+17
+
+[WATCH5]
+Gnocchi prateado
+
+[FEC_PAD]
+Controle
+
+[SGPROF]
+~h~Habilidade em jogos de azar~w~ - Nivel Apostador de alto risco alcancado. Sua aposta maxima aumentou para $100.000. Agora voce pode pegar emprestado ate $100.000 do cassino.
+
+[BUCCANE]
+Buccaneer
+
+[FEO_PLA]
+Configuracao do jogador
+
+[MTOR04J]
+Voce vai ter que provar que sabe pilotar
+
+[LOT]
+Come-A-Lot
+
+[GF_0063]
+Voce escolheu o tipo de lugar que ela gosta!
+
+[ANR_16]
+~r~Voce foi derrotado.
+
+[#63067DAC]
+Roda do mouse para frente
+
+[BRDEXH2]
+Escapamento Slamin
+
+[RATNG29]
+Parceiro
+
+[GUN3]
+Micro submetralhadoras
+
+[MKP01B]
+Beleza, Carl, aqui e o Paulo.
+
+[CHANGED]
+Roupas trocadas
+
+[CUT30]
+Aproveite os jogos multijogador locais antes que tudo fique online.
+
+[SWE1_BL]
+Vamos nessa, acelera!
+
+[SHERR]
+Reservatorio Sherman
+
+[CHEAT6]
+Gordura 50%
+
+[MBARB6B]
+Oi, Barbara, beleza? Olha, vou passar ai para te buscar em uns dez minutos, certo?
+
+[CRED715]
+Pressione ~m~~widget_roulette_left~ para atirar nos carros.~N~~r~AVISO~s~: Muitos veiculos na tela podem travar o jogo. Use o mod com moderacao.
+
+[FEA_R10]
+WCTR
+
+[MCES01E]
+Sim, acho que sim. Aonde queremos chegar com isso?
+
+[FEC_CF4]
+Configuracao 4
+
+[MTRU01C]
+Quem e?
+
+[TSHRBO1]
+Bobo Ape T
+
+[FEC_FNC]
+F~1~
+
+[W_NUM13]
+Black - 13
+
+[WEATH14]
+Nevoeiro intenso
+
+[CONS_5]
+Use ~m~~widget_camera~ para mudar a visao da camera.
+
+[#63FB85AD]
+Toque rapido
+
+[CRED311]
+WBDYG2
+
+[#6416E961]
+Para responder positivamente, pressione ~m~~widget_reply_yes~. Para responder negativamente, pressione ~m~~widget_reply_no~.
+
+[B_NUM33]
+Black - 33
+
+[CUT34]
+Acerte pedestres ou veiculos para faze-los voar.
+
+[#6439B166]
+Aumentar zoom da arma.
+
+[ENFORCR]
+Enforcer
+
+[FES_SED]
+Selecione o arquivo salvo que deseja excluir:
+
+[GUN7]
+Arremessaveis
+
+[CAT_DD]
+Fica ao norte daqui.
+
+[#644E466D]
+Para atirar de dentro do carro, pressione ~m~~widget_vehicle_shoot_left~ ou ~m~~widget_vehicle_shoot_right~.
+
+[FEM_FFF]
+Preencher primeiro arquivo com Guff
+
+[MKP01F]
+Sim, valeu, cara. Agradeco pela oportunidade.
+
+[WEATH10]
+Dia seguinte
+
+[W_NUM17]
+Black - 17
+
+[CRED315]
+HMYDRUG
+
+[CONS_1]
+Empurre o analogico esquerdo para a esquerda ou direita para girar o guindaste com bola de demolicao.
+
+[FEC_TSM]
+Ativar/desativar submissoes
+
+[ST_INC]
+~a~ aumentado em ~1~.~1~. Novo valor: ~1~.~1~
+
+[CRD153A]
+Milly Cottam
+
+[MCES01A]
+Ei, quem e?
+
+[CRED148]
+Diretor de estudio
+
+[MTRU01G]
+Quem?
+
+[CHEAT2]
+Musculos 0%
+
+[CRED711]
+Primeira pessoa experimental (por Kaizo M)
+
+[INSTUN]
+Manobra insana
+
+[CRED048]
+Rancho The Big Spread
+
+[CRED611]
+WFYCRP
+
+[CHINO4]
+Calca chino azul
+
+[#6544F889]
+Pular
+
+[STAT250]
+Melhor tempo no ataque de rampa de bicicleta para 2 jogadores
+
+[CRED215]
+Page 27
+
+[MJIZ01F]
+Ele esta esperando por voce em um sedan de quatro portas.
+
+[MDEN_5B]
+Ei, Denise, querida, vou te tratar muito bem. Passo para te buscar mais tarde.
+
+[FEA_FM7]
+ROCK MODERNO
+
+[STWE009]
+AK47
+
+[GYM1_26]
+20 libras
+
+[#656967AF]
+VOLTA
+
+[AMMUC]
+~s~Voce nao pode comprar mais municao para esta arma.
+
+[#656B6351]
+Ha botoes sobrepostos. Corrija isso para continuar.
+
+[HELP21B]
+Toque em ~m~~widget_enter_car~ para sair do veiculo atual.
+
+[HHIKE]
+Caroneiro
+
+[MMILL3B]
+Oi, Millie! Vou passar ai para te buscar!
+
+[STRIP2]
+Clube de striptease
+
+[HIGHFAD]
+Degrade alto
+
+[GF_0067]
+Nao satisfazer uma mulher e um CRIME!
+
+[WATCH1]
+Crowex dourado
+
+[J_NUM13]
+13
+
+[OVS]
+Old Venturas Strip
+
+[LRDW4]
+Fios
+
+[MTOR01C]
+Tenho algumas informacoes sobre seu irmao.
+
+[MWUZ00F]
+Venha aqui e se apresente.
+
+[AMMUN4]
+Ammu-Nation
+
+[GF_3B]
+Mais um bastardo inutil!
+
+[RYDER_2]
+Roubo ao Tio Sam
+
+[BURLOW]
+Combo infantil Moo
+
+[WEAPON]
+Arma
+
+[SHRK10A]
+Carl Johnson. Um passarinho me contou que voce esta na cidade.
+
+[SHOP3]
+Sub Urban
 
